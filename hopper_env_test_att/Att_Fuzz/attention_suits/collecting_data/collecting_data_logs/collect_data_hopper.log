@@ -1,0 +1,1004 @@
+###########################
+### collecting start ###
+###########################
+This episode performence is good, episode_reward=3250.8923757947146,step=1000,tag=1
+This episode performence is good, episode_reward=3259.0975425053875,step=1000,tag=1
+This episode performence is good, episode_reward=3258.231297136761,step=1000,tag=1
+This episode performence is bad, episode_reward=3027.3323845836676,step=874, tag=0
+This episode performence is bad, episode_reward=2126.4996879195373,step=632, tag=0
+This episode performence is bad, episode_reward=2345.3669642068835,step=670, tag=0
+This episode performence is good, episode_reward=3246.5755580575765,step=1000,tag=1
+This episode performence is good, episode_reward=3259.1646529054983,step=1000,tag=1
+This episode performence is good, episode_reward=3254.1032503809593,step=1000,tag=1
+This episode performence is bad, episode_reward=2329.3170318206808,step=637, tag=0
+This episode performence is good, episode_reward=3251.4947484281774,step=1000,tag=1
+This episode performence is good, episode_reward=3259.617962057655,step=1000,tag=1
+This episode performence is bad, episode_reward=2188.289649651802,step=605, tag=0
+This episode performence is good, episode_reward=3253.7101953536476,step=1000,tag=1
+This episode performence is good, episode_reward=3253.5064440211863,step=1000,tag=1
+This episode performence is good, episode_reward=3256.77742460268,step=1000,tag=1
+This episode performence is bad, episode_reward=2829.28587070376,step=816, tag=0
+This episode performence is good, episode_reward=3257.4753163147993,step=1000,tag=1
+This episode performence is good, episode_reward=3263.7301087298024,step=1000,tag=1
+This episode performence is good, episode_reward=3251.9643334661164,step=1000,tag=1
+This episode performence is bad, episode_reward=2059.9570501960475,step=567, tag=0
+This episode performence is good, episode_reward=3283.923998126961,step=1000,tag=1
+This episode performence is good, episode_reward=3283.004272627421,step=1000,tag=1
+This episode performence is good, episode_reward=3254.879112534829,step=1000,tag=1
+This episode performence is good, episode_reward=3252.1693362082256,step=1000,tag=1
+This episode performence is good, episode_reward=3260.1762606616603,step=1000,tag=1
+This episode performence is bad, episode_reward=2167.2800726228165,step=604, tag=0
+This episode performence is bad, episode_reward=2575.2244038625026,step=741, tag=0
+This episode performence is good, episode_reward=3254.013757346313,step=1000,tag=1
+This episode performence is bad, episode_reward=2808.803695266838,step=788, tag=0
+This episode performence is good, episode_reward=3247.846443153215,step=1000,tag=1
+This episode performence is bad, episode_reward=2429.3863790660325,step=675, tag=0
+This episode performence is good, episode_reward=3337.823551097266,step=1000,tag=1
+This episode performence is good, episode_reward=3262.868148382358,step=1000,tag=1
+This episode performence is good, episode_reward=3244.6926466981545,step=1000,tag=1
+This episode performence is bad, episode_reward=2674.046179803002,step=763, tag=0
+This episode performence is good, episode_reward=3252.87851590054,step=1000,tag=1
+This episode performence is good, episode_reward=3254.838712106697,step=1000,tag=1
+This episode performence is bad, episode_reward=3383.151603195946,step=966, tag=0
+This episode performence is good, episode_reward=3250.9301952604787,step=1000,tag=1
+This episode performence is good, episode_reward=3264.6744634566626,step=1000,tag=1
+This episode performence is bad, episode_reward=2195.422453489529,step=603, tag=0
+This episode performence is bad, episode_reward=2146.059310814258,step=610, tag=0
+This episode performence is good, episode_reward=3259.705681446594,step=1000,tag=1
+This episode performence is good, episode_reward=3259.156778635252,step=1000,tag=1
+This episode performence is good, episode_reward=3256.6897946319277,step=1000,tag=1
+This episode performence is good, episode_reward=3255.9691365744725,step=1000,tag=1
+This episode performence is good, episode_reward=3267.5332058790514,step=1000,tag=1
+This episode performence is bad, episode_reward=2891.689033259178,step=819, tag=0
+This episode performence is bad, episode_reward=2619.295520939095,step=736, tag=0
+This episode performence is good, episode_reward=3257.7794459050083,step=1000,tag=1
+This episode performence is bad, episode_reward=2514.083383421647,step=703, tag=0
+This episode performence is good, episode_reward=3246.1895936521723,step=1000,tag=1
+This episode performence is good, episode_reward=3278.0313405246707,step=1000,tag=1
+This episode performence is good, episode_reward=3261.4577402037808,step=1000,tag=1
+This episode performence is bad, episode_reward=2597.16721372602,step=718, tag=0
+This episode performence is good, episode_reward=3250.0988449066012,step=1000,tag=1
+This episode performence is good, episode_reward=3260.2962351344204,step=1000,tag=1
+This episode performence is good, episode_reward=3252.8235416372213,step=1000,tag=1
+This episode performence is good, episode_reward=3255.2722388791212,step=1000,tag=1
+This episode performence is bad, episode_reward=2093.472457718412,step=577, tag=0
+This episode performence is good, episode_reward=3249.462526162902,step=1000,tag=1
+This episode performence is good, episode_reward=3258.943976633502,step=1000,tag=1
+This episode performence is good, episode_reward=3254.5250884659044,step=1000,tag=1
+This episode performence is good, episode_reward=3260.1030447326953,step=1000,tag=1
+This episode performence is good, episode_reward=3250.9361977058634,step=1000,tag=1
+This episode performence is good, episode_reward=3257.651192937708,step=1000,tag=1
+This episode performence is bad, episode_reward=2423.71268593118,step=677, tag=0
+This episode performence is good, episode_reward=3434.826301589221,step=1000,tag=1
+This episode performence is good, episode_reward=3272.8207093784813,step=1000,tag=1
+This episode performence is good, episode_reward=3258.066024281688,step=1000,tag=1
+This episode performence is bad, episode_reward=2122.8162576220957,step=588, tag=0
+This episode performence is good, episode_reward=3258.338105612008,step=1000,tag=1
+This episode performence is good, episode_reward=3251.6270489214016,step=1000,tag=1
+This episode performence is bad, episode_reward=2245.3054284790396,step=617, tag=0
+This episode performence is good, episode_reward=3250.252951806261,step=1000,tag=1
+This episode performence is good, episode_reward=3254.4936866863436,step=1000,tag=1
+This episode performence is good, episode_reward=3248.9299109535064,step=1000,tag=1
+This episode performence is good, episode_reward=3259.3151053533825,step=1000,tag=1
+This episode performence is good, episode_reward=3259.192975241173,step=1000,tag=1
+This episode performence is good, episode_reward=3258.7499681897725,step=1000,tag=1
+This episode performence is good, episode_reward=3258.2851411249553,step=1000,tag=1
+This episode performence is good, episode_reward=3250.245424796734,step=1000,tag=1
+This episode performence is good, episode_reward=3268.277576253161,step=1000,tag=1
+This episode performence is good, episode_reward=3261.168161323066,step=1000,tag=1
+This episode performence is bad, episode_reward=2213.949465950328,step=606, tag=0
+This episode performence is good, episode_reward=3255.6329309691105,step=1000,tag=1
+This episode performence is bad, episode_reward=2072.6592922516174,step=591, tag=0
+This episode performence is good, episode_reward=3254.789268089472,step=1000,tag=1
+This episode performence is good, episode_reward=3282.3743320026015,step=1000,tag=1
+This episode performence is good, episode_reward=3252.484360009857,step=1000,tag=1
+This episode performence is good, episode_reward=3259.802114811787,step=1000,tag=1
+This episode performence is good, episode_reward=3260.2634980104776,step=1000,tag=1
+This episode performence is bad, episode_reward=2622.0893413904737,step=740, tag=0
+This episode performence is good, episode_reward=3261.35076169545,step=1000,tag=1
+This episode performence is good, episode_reward=3250.3681648668594,step=1000,tag=1
+This episode performence is good, episode_reward=3261.5634993866356,step=1000,tag=1
+This episode performence is bad, episode_reward=2090.1725272854983,step=597, tag=0
+This episode performence is good, episode_reward=3260.202345881766,step=1000,tag=1
+This episode performence is good, episode_reward=3256.58781375013,step=1000,tag=1
+This episode performence is good, episode_reward=3252.9474934976047,step=1000,tag=1
+This episode performence is bad, episode_reward=2435.2763504983386,step=685, tag=0
+This episode performence is good, episode_reward=3250.5878895632604,step=1000,tag=1
+This episode performence is good, episode_reward=3287.4151529244946,step=1000,tag=1
+This episode performence is good, episode_reward=3260.1803858006547,step=1000,tag=1
+This episode performence is good, episode_reward=3268.501837157861,step=1000,tag=1
+This episode performence is good, episode_reward=3262.094139401106,step=1000,tag=1
+This episode performence is bad, episode_reward=2448.9600611412097,step=682, tag=0
+This episode performence is good, episode_reward=3253.058173728373,step=1000,tag=1
+This episode performence is good, episode_reward=3258.5720941893555,step=1000,tag=1
+This episode performence is good, episode_reward=3253.6857597370004,step=1000,tag=1
+This episode performence is good, episode_reward=3247.421807102381,step=1000,tag=1
+This episode performence is good, episode_reward=3265.5368365565737,step=1000,tag=1
+This episode performence is good, episode_reward=3252.837928035989,step=1000,tag=1
+This episode performence is good, episode_reward=3254.372398762039,step=1000,tag=1
+This episode performence is bad, episode_reward=2351.873774989367,step=645, tag=0
+This episode performence is good, episode_reward=3265.3750103628367,step=1000,tag=1
+This episode performence is bad, episode_reward=2153.1693835388523,step=612, tag=0
+This episode performence is good, episode_reward=3259.1689193211782,step=1000,tag=1
+This episode performence is good, episode_reward=3247.0528933123364,step=1000,tag=1
+This episode performence is bad, episode_reward=2318.3360845946604,step=645, tag=0
+This episode performence is good, episode_reward=3262.3544876357264,step=1000,tag=1
+This episode performence is good, episode_reward=3248.1012868834005,step=1000,tag=1
+This episode performence is good, episode_reward=3251.125431792712,step=1000,tag=1
+This episode performence is good, episode_reward=3251.5854610032065,step=1000,tag=1
+This episode performence is good, episode_reward=3264.150667149566,step=1000,tag=1
+This episode performence is good, episode_reward=3260.2084910659696,step=1000,tag=1
+This episode performence is good, episode_reward=3404.049474647909,step=1000,tag=1
+This episode performence is bad, episode_reward=2269.0951864083377,step=622, tag=0
+This episode performence is good, episode_reward=3265.483150433254,step=1000,tag=1
+This episode performence is good, episode_reward=3269.1422470599514,step=1000,tag=1
+This episode performence is good, episode_reward=3253.3494749602114,step=1000,tag=1
+This episode performence is bad, episode_reward=2206.7005598777464,step=614, tag=0
+This episode performence is good, episode_reward=3247.8914500738933,step=1000,tag=1
+This episode performence is good, episode_reward=3249.8276949462797,step=1000,tag=1
+This episode performence is bad, episode_reward=1852.1816943249976,step=524, tag=0
+This episode performence is good, episode_reward=3316.3059899371506,step=1000,tag=1
+This episode performence is good, episode_reward=3263.040730836245,step=1000,tag=1
+This episode performence is good, episode_reward=3285.5952819548156,step=1000,tag=1
+This episode performence is good, episode_reward=3258.8303237830787,step=1000,tag=1
+This episode performence is bad, episode_reward=3346.0653795807766,step=951, tag=0
+This episode performence is good, episode_reward=3254.8298197803665,step=1000,tag=1
+This episode performence is bad, episode_reward=2322.6475397769987,step=636, tag=0
+This episode performence is good, episode_reward=3256.427718359546,step=1000,tag=1
+This episode performence is good, episode_reward=3257.583711808318,step=1000,tag=1
+This episode performence is good, episode_reward=3261.166915622593,step=1000,tag=1
+This episode performence is bad, episode_reward=3311.711029042333,step=956, tag=0
+This episode performence is good, episode_reward=3257.93428164249,step=1000,tag=1
+This episode performence is good, episode_reward=3256.928589411099,step=1000,tag=1
+This episode performence is good, episode_reward=3260.963641438977,step=1000,tag=1
+This episode performence is good, episode_reward=3261.5605524408315,step=1000,tag=1
+This episode performence is bad, episode_reward=2281.309245613508,step=624, tag=0
+This episode performence is bad, episode_reward=2132.5208124927335,step=591, tag=0
+This episode performence is good, episode_reward=3490.9410341973,step=1000,tag=1
+This episode performence is bad, episode_reward=2432.09210049281,step=678, tag=0
+This episode performence is good, episode_reward=3251.7139558840813,step=1000,tag=1
+This episode performence is good, episode_reward=3262.199073391584,step=1000,tag=1
+This episode performence is good, episode_reward=3242.3461467983093,step=1000,tag=1
+This episode performence is bad, episode_reward=2364.144252995809,step=645, tag=0
+This episode performence is good, episode_reward=3260.0769036551324,step=1000,tag=1
+This episode performence is good, episode_reward=3251.7746234315955,step=1000,tag=1
+This episode performence is good, episode_reward=3254.930678866416,step=1000,tag=1
+This episode performence is good, episode_reward=3255.3410333269358,step=1000,tag=1
+This episode performence is good, episode_reward=3264.319185718083,step=1000,tag=1
+This episode performence is good, episode_reward=3263.7632562209556,step=1000,tag=1
+This episode performence is good, episode_reward=3252.1925359032125,step=1000,tag=1
+This episode performence is good, episode_reward=3249.739199827294,step=1000,tag=1
+This episode performence is good, episode_reward=3254.1126310723275,step=1000,tag=1
+This episode performence is good, episode_reward=3251.0515162791744,step=1000,tag=1
+This episode performence is good, episode_reward=3261.5640698498814,step=1000,tag=1
+This episode performence is good, episode_reward=3253.4432827590044,step=1000,tag=1
+This episode performence is good, episode_reward=3259.4854634877456,step=1000,tag=1
+This episode performence is good, episode_reward=3259.485168648681,step=1000,tag=1
+This episode performence is good, episode_reward=3257.098668185081,step=1000,tag=1
+This episode performence is good, episode_reward=3248.7024276136854,step=1000,tag=1
+This episode performence is good, episode_reward=3254.966977542602,step=1000,tag=1
+This episode performence is bad, episode_reward=2889.7140148786534,step=821, tag=0
+This episode performence is bad, episode_reward=2416.838555359411,step=678, tag=0
+This episode performence is good, episode_reward=3259.5088593252394,step=1000,tag=1
+This episode performence is bad, episode_reward=2441.7691359339824,step=694, tag=0
+This episode performence is good, episode_reward=3261.9188564071796,step=1000,tag=1
+This episode performence is good, episode_reward=3258.754439042272,step=1000,tag=1
+This episode performence is good, episode_reward=3258.0083472143738,step=1000,tag=1
+This episode performence is good, episode_reward=3255.0768049779376,step=1000,tag=1
+This episode performence is bad, episode_reward=2385.4420821251997,step=684, tag=0
+This episode performence is good, episode_reward=3259.10914682002,step=1000,tag=1
+This episode performence is good, episode_reward=3258.921313578823,step=1000,tag=1
+This episode performence is good, episode_reward=3309.2096003583474,step=1000,tag=1
+This episode performence is bad, episode_reward=3326.053591475915,step=940, tag=0
+This episode performence is good, episode_reward=3252.5769251356414,step=1000,tag=1
+This episode performence is bad, episode_reward=2663.686571630061,step=763, tag=0
+This episode performence is good, episode_reward=3249.8586830760214,step=1000,tag=1
+This episode performence is good, episode_reward=3253.5020872865066,step=1000,tag=1
+This episode performence is bad, episode_reward=2214.2732719226947,step=607, tag=0
+This episode performence is good, episode_reward=3394.3435250882767,step=1000,tag=1
+This episode performence is good, episode_reward=3255.215786467739,step=1000,tag=1
+This episode performence is bad, episode_reward=2091.2386533904732,step=575, tag=0
+This episode performence is good, episode_reward=3250.3529848280145,step=1000,tag=1
+This episode performence is bad, episode_reward=2113.881419509081,step=584, tag=0
+This episode performence is bad, episode_reward=3126.8828831094183,step=900, tag=0
+This episode performence is good, episode_reward=3246.445314940562,step=1000,tag=1
+This episode performence is good, episode_reward=3267.7742414741865,step=1000,tag=1
+This episode performence is bad, episode_reward=2419.0205055189845,step=688, tag=0
+This episode performence is good, episode_reward=3250.6961193324846,step=1000,tag=1
+This episode performence is bad, episode_reward=2431.1797205222488,step=685, tag=0
+This episode performence is bad, episode_reward=2216.8876379564967,step=608, tag=0
+This episode performence is good, episode_reward=3268.0911725180495,step=1000,tag=1
+This episode performence is bad, episode_reward=2573.013813416402,step=713, tag=0
+This episode performence is good, episode_reward=3249.691270199569,step=1000,tag=1
+This episode performence is good, episode_reward=3261.642488018993,step=1000,tag=1
+This episode performence is good, episode_reward=3254.0527831188833,step=1000,tag=1
+This episode performence is good, episode_reward=3267.3265500143,step=1000,tag=1
+This episode performence is bad, episode_reward=2193.4182402788924,step=603, tag=0
+This episode performence is good, episode_reward=3253.8831898614894,step=1000,tag=1
+This episode performence is good, episode_reward=3247.364098677556,step=1000,tag=1
+This episode performence is good, episode_reward=3252.2449714991285,step=1000,tag=1
+This episode performence is bad, episode_reward=3028.0903604839423,step=856, tag=0
+This episode performence is good, episode_reward=3250.6220816526784,step=1000,tag=1
+This episode performence is good, episode_reward=3254.703127784825,step=1000,tag=1
+This episode performence is good, episode_reward=3256.597056492165,step=1000,tag=1
+This episode performence is bad, episode_reward=2175.805318244408,step=603, tag=0
+This episode performence is good, episode_reward=3262.946517864449,step=1000,tag=1
+This episode performence is good, episode_reward=3253.4449016277613,step=1000,tag=1
+This episode performence is good, episode_reward=3255.4742226088015,step=1000,tag=1
+This episode performence is good, episode_reward=3253.18967200671,step=1000,tag=1
+This episode performence is good, episode_reward=3261.188595954011,step=1000,tag=1
+This episode performence is good, episode_reward=3258.9230785927903,step=1000,tag=1
+This episode performence is good, episode_reward=3249.4379621291055,step=1000,tag=1
+This episode performence is bad, episode_reward=3269.8987466716853,step=915, tag=0
+This episode performence is good, episode_reward=3263.705414343427,step=1000,tag=1
+This episode performence is bad, episode_reward=2092.4893592747394,step=575, tag=0
+This episode performence is good, episode_reward=3252.1633008900985,step=1000,tag=1
+This episode performence is good, episode_reward=3254.368725562816,step=1000,tag=1
+This episode performence is good, episode_reward=3248.365211137243,step=1000,tag=1
+This episode performence is good, episode_reward=3272.1806889411,step=1000,tag=1
+This episode performence is bad, episode_reward=2612.88030671239,step=727, tag=0
+This episode performence is bad, episode_reward=2428.685199282532,step=680, tag=0
+This episode performence is bad, episode_reward=2599.4379864046923,step=727, tag=0
+This episode performence is good, episode_reward=3259.6421922357663,step=1000,tag=1
+This episode performence is good, episode_reward=3260.346205550247,step=1000,tag=1
+This episode performence is bad, episode_reward=3052.3751255365914,step=869, tag=0
+This episode performence is good, episode_reward=3260.0062791436594,step=1000,tag=1
+This episode performence is good, episode_reward=3248.509126725725,step=1000,tag=1
+This episode performence is good, episode_reward=3251.314052478091,step=1000,tag=1
+This episode performence is good, episode_reward=3254.4949871341123,step=1000,tag=1
+This episode performence is good, episode_reward=3254.314841505533,step=1000,tag=1
+This episode performence is good, episode_reward=3260.512834585154,step=1000,tag=1
+This episode performence is good, episode_reward=3258.9079931443694,step=1000,tag=1
+This episode performence is bad, episode_reward=2348.789840617633,step=643, tag=0
+This episode performence is good, episode_reward=3259.1607315746733,step=1000,tag=1
+This episode performence is good, episode_reward=3267.4969255328533,step=1000,tag=1
+This episode performence is good, episode_reward=3256.7532979252383,step=1000,tag=1
+This episode performence is bad, episode_reward=2334.760971543146,step=648, tag=0
+This episode performence is good, episode_reward=3269.305327912723,step=1000,tag=1
+This episode performence is bad, episode_reward=3509.8725502611474,step=988, tag=0
+This episode performence is good, episode_reward=3256.804719967515,step=1000,tag=1
+This episode performence is good, episode_reward=3266.2982409509655,step=1000,tag=1
+This episode performence is bad, episode_reward=2926.6668537922196,step=823, tag=0
+This episode performence is bad, episode_reward=2363.414378652741,step=658, tag=0
+This episode performence is good, episode_reward=3261.508461022515,step=1000,tag=1
+This episode performence is good, episode_reward=3245.3194067601435,step=1000,tag=1
+This episode performence is good, episode_reward=3257.353755626357,step=1000,tag=1
+This episode performence is good, episode_reward=3265.352642096427,step=1000,tag=1
+This episode performence is bad, episode_reward=2610.343202617335,step=718, tag=0
+This episode performence is good, episode_reward=3244.86760113999,step=1000,tag=1
+This episode performence is bad, episode_reward=3108.8868002978,step=892, tag=0
+This episode performence is good, episode_reward=3249.44083912826,step=1000,tag=1
+This episode performence is good, episode_reward=3261.028240898589,step=1000,tag=1
+This episode performence is bad, episode_reward=3070.1174472993066,step=887, tag=0
+This episode performence is good, episode_reward=3260.559158448335,step=1000,tag=1
+This episode performence is good, episode_reward=3257.536610417864,step=1000,tag=1
+This episode performence is good, episode_reward=3251.554394066501,step=1000,tag=1
+This episode performence is bad, episode_reward=2440.426411907793,step=679, tag=0
+This episode performence is good, episode_reward=3260.4141869789096,step=1000,tag=1
+This episode performence is good, episode_reward=3255.848710117193,step=1000,tag=1
+This episode performence is bad, episode_reward=2395.503254055413,step=684, tag=0
+This episode performence is good, episode_reward=3270.2761696598,step=1000,tag=1
+This episode performence is good, episode_reward=3254.431387544202,step=1000,tag=1
+This episode performence is bad, episode_reward=3363.7281653245586,step=965, tag=0
+This episode performence is good, episode_reward=3261.04981875423,step=1000,tag=1
+This episode performence is good, episode_reward=3254.7297722261987,step=1000,tag=1
+This episode performence is bad, episode_reward=2337.518910181822,step=643, tag=0
+This episode performence is good, episode_reward=3259.750755630308,step=1000,tag=1
+This episode performence is good, episode_reward=3251.239737749338,step=1000,tag=1
+This episode performence is good, episode_reward=3259.2535348309,step=1000,tag=1
+This episode performence is bad, episode_reward=2616.8625391230994,step=749, tag=0
+This episode performence is bad, episode_reward=2605.1156608221013,step=729, tag=0
+This episode performence is bad, episode_reward=2154.5046845300885,step=606, tag=0
+This episode performence is good, episode_reward=3253.4447846700223,step=1000,tag=1
+This episode performence is good, episode_reward=3248.1412420983124,step=1000,tag=1
+This episode performence is good, episode_reward=3249.6998544627436,step=1000,tag=1
+This episode performence is good, episode_reward=3255.183393873776,step=1000,tag=1
+This episode performence is good, episode_reward=3267.960848965502,step=1000,tag=1
+This episode performence is bad, episode_reward=2551.1732166464894,step=734, tag=0
+This episode performence is bad, episode_reward=2356.721613553467,step=700, tag=0
+This episode performence is bad, episode_reward=2249.2420655235046,step=615, tag=0
+This episode performence is good, episode_reward=3256.7681474992587,step=1000,tag=1
+This episode performence is good, episode_reward=3262.9645188427517,step=1000,tag=1
+This episode performence is bad, episode_reward=2145.4026737502622,step=608, tag=0
+This episode performence is bad, episode_reward=2404.9883931598897,step=684, tag=0
+This episode performence is good, episode_reward=3256.014602626786,step=1000,tag=1
+This episode performence is good, episode_reward=3250.9186647571028,step=1000,tag=1
+This episode performence is good, episode_reward=3268.339731704595,step=1000,tag=1
+This episode performence is bad, episode_reward=2126.4173467123146,step=592, tag=0
+This episode performence is good, episode_reward=3252.9279262761934,step=1000,tag=1
+This episode performence is good, episode_reward=3263.3770387520076,step=1000,tag=1
+This episode performence is bad, episode_reward=3102.5404286246458,step=898, tag=0
+This episode performence is good, episode_reward=3250.0922643508197,step=1000,tag=1
+This episode performence is good, episode_reward=3258.187971720672,step=1000,tag=1
+This episode performence is good, episode_reward=3251.4048545852625,step=1000,tag=1
+This episode performence is good, episode_reward=3378.9753351322192,step=1000,tag=1
+This episode performence is good, episode_reward=3258.9789058655847,step=1000,tag=1
+This episode performence is good, episode_reward=3254.884104542627,step=1000,tag=1
+This episode performence is good, episode_reward=3263.0246084577807,step=1000,tag=1
+This episode performence is bad, episode_reward=2697.927648012665,step=759, tag=0
+This episode performence is bad, episode_reward=2262.373296317054,step=620, tag=0
+This episode performence is good, episode_reward=3523.187426037973,step=1000,tag=1
+This episode performence is bad, episode_reward=3299.4082663123622,step=955, tag=0
+This episode performence is good, episode_reward=3254.365245121532,step=1000,tag=1
+This episode performence is good, episode_reward=3256.82995853555,step=1000,tag=1
+This episode performence is bad, episode_reward=2176.2484354243165,step=619, tag=0
+This episode performence is good, episode_reward=3320.2765614405357,step=1000,tag=1
+This episode performence is good, episode_reward=3275.4305900968484,step=1000,tag=1
+This episode performence is good, episode_reward=3256.397102265914,step=1000,tag=1
+This episode performence is bad, episode_reward=2440.949561033618,step=696, tag=0
+This episode performence is good, episode_reward=3256.8297850985755,step=1000,tag=1
+This episode performence is good, episode_reward=3246.9301892137514,step=1000,tag=1
+This episode performence is bad, episode_reward=2253.5648493043086,step=617, tag=0
+This episode performence is good, episode_reward=3249.300284320905,step=1000,tag=1
+This episode performence is good, episode_reward=3256.2674841070234,step=1000,tag=1
+This episode performence is good, episode_reward=3256.475532560722,step=1000,tag=1
+This episode performence is good, episode_reward=3262.432124392052,step=1000,tag=1
+This episode performence is bad, episode_reward=3338.5097528107362,step=940, tag=0
+This episode performence is bad, episode_reward=2623.7145688935298,step=749, tag=0
+This episode performence is good, episode_reward=3262.2500357150216,step=1000,tag=1
+This episode performence is good, episode_reward=3256.6005315095117,step=1000,tag=1
+This episode performence is good, episode_reward=3259.047775552483,step=1000,tag=1
+This episode performence is bad, episode_reward=2823.9299380797906,step=810, tag=0
+This episode performence is bad, episode_reward=2706.271745743724,step=759, tag=0
+This episode performence is bad, episode_reward=2130.729676105381,step=599, tag=0
+This episode performence is good, episode_reward=3262.388375127991,step=1000,tag=1
+This episode performence is good, episode_reward=3254.696921554378,step=1000,tag=1
+This episode performence is bad, episode_reward=2477.201560842779,step=683, tag=0
+This episode performence is good, episode_reward=3254.981849429535,step=1000,tag=1
+This episode performence is bad, episode_reward=2191.272731360494,step=614, tag=0
+This episode performence is good, episode_reward=3258.2265852144396,step=1000,tag=1
+This episode performence is good, episode_reward=3250.9520370000605,step=1000,tag=1
+This episode performence is good, episode_reward=3324.9628143056725,step=1000,tag=1
+This episode performence is good, episode_reward=3261.223048739791,step=1000,tag=1
+This episode performence is bad, episode_reward=2374.6180008826987,step=662, tag=0
+This episode performence is good, episode_reward=3276.838429463123,step=1000,tag=1
+This episode performence is good, episode_reward=3257.7328763692612,step=1000,tag=1
+This episode performence is good, episode_reward=3260.5534788347695,step=1000,tag=1
+This episode performence is bad, episode_reward=2446.3040516226392,step=686, tag=0
+This episode performence is good, episode_reward=3385.425347278122,step=1000,tag=1
+This episode performence is good, episode_reward=3250.3696192908073,step=1000,tag=1
+This episode performence is bad, episode_reward=2323.8386662550724,step=634, tag=0
+This episode performence is good, episode_reward=3257.542179772911,step=1000,tag=1
+This episode performence is good, episode_reward=3256.514737493688,step=1000,tag=1
+This episode performence is good, episode_reward=3257.994637734119,step=1000,tag=1
+This episode performence is good, episode_reward=3266.6154385240916,step=1000,tag=1
+This episode performence is good, episode_reward=3254.0879645318805,step=1000,tag=1
+This episode performence is good, episode_reward=3252.6517175699755,step=1000,tag=1
+This episode performence is bad, episode_reward=2136.5881657316068,step=605, tag=0
+This episode performence is good, episode_reward=3278.1262828324197,step=1000,tag=1
+This episode performence is bad, episode_reward=2162.624169703611,step=613, tag=0
+This episode performence is bad, episode_reward=2354.085548001801,step=654, tag=0
+This episode performence is bad, episode_reward=2346.7660387146884,step=671, tag=0
+This episode performence is bad, episode_reward=2399.3400855296077,step=679, tag=0
+This episode performence is good, episode_reward=3352.2430174538663,step=1000,tag=1
+This episode performence is good, episode_reward=3247.185945677105,step=1000,tag=1
+This episode performence is good, episode_reward=3261.890022707987,step=1000,tag=1
+This episode performence is bad, episode_reward=3087.656336346853,step=896, tag=0
+This episode performence is bad, episode_reward=3457.3652730657886,step=983, tag=0
+This episode performence is bad, episode_reward=3379.0998813856977,step=969, tag=0
+This episode performence is good, episode_reward=3256.1280069697004,step=1000,tag=1
+This episode performence is good, episode_reward=3265.334994335123,step=1000,tag=1
+This episode performence is good, episode_reward=3249.397851642471,step=1000,tag=1
+This episode performence is good, episode_reward=3257.2820980297683,step=1000,tag=1
+This episode performence is good, episode_reward=3255.105622827128,step=1000,tag=1
+This episode performence is good, episode_reward=3251.017341041518,step=1000,tag=1
+This episode performence is good, episode_reward=3263.4632401517288,step=1000,tag=1
+This episode performence is bad, episode_reward=2226.5193300775927,step=623, tag=0
+This episode performence is good, episode_reward=3259.377890363527,step=1000,tag=1
+This episode performence is good, episode_reward=3262.117561510487,step=1000,tag=1
+This episode performence is good, episode_reward=3257.2579621263067,step=1000,tag=1
+This episode performence is good, episode_reward=3254.528193084652,step=1000,tag=1
+This episode performence is good, episode_reward=3263.9813351638277,step=1000,tag=1
+This episode performence is good, episode_reward=3260.7535671268106,step=1000,tag=1
+This episode performence is good, episode_reward=3243.327511756348,step=1000,tag=1
+This episode performence is good, episode_reward=3259.130830926751,step=1000,tag=1
+This episode performence is bad, episode_reward=2135.988784761827,step=609, tag=0
+This episode performence is good, episode_reward=3245.9161588910283,step=1000,tag=1
+This episode performence is good, episode_reward=3256.996951977154,step=1000,tag=1
+This episode performence is bad, episode_reward=2257.4490055696983,step=624, tag=0
+This episode performence is good, episode_reward=3256.89126235189,step=1000,tag=1
+This episode performence is bad, episode_reward=2552.7696676190217,step=715, tag=0
+This episode performence is good, episode_reward=3280.2002077818597,step=1000,tag=1
+This episode performence is bad, episode_reward=2081.8420947676946,step=596, tag=0
+This episode performence is good, episode_reward=3245.8813806116345,step=1000,tag=1
+This episode performence is good, episode_reward=3288.709935508042,step=1000,tag=1
+This episode performence is bad, episode_reward=2841.8926065920723,step=798, tag=0
+This episode performence is good, episode_reward=3268.3084533067336,step=1000,tag=1
+This episode performence is bad, episode_reward=2126.0481693666743,step=588, tag=0
+This episode performence is bad, episode_reward=3039.6185644746424,step=847, tag=0
+This episode performence is good, episode_reward=3269.6484297429547,step=1000,tag=1
+This episode performence is good, episode_reward=3272.484120636615,step=1000,tag=1
+This episode performence is good, episode_reward=3382.677145807823,step=1000,tag=1
+This episode performence is good, episode_reward=3261.568615816793,step=1000,tag=1
+This episode performence is good, episode_reward=3262.7197795283128,step=1000,tag=1
+This episode performence is good, episode_reward=3261.8192379664565,step=1000,tag=1
+This episode performence is good, episode_reward=3248.7870090601864,step=1000,tag=1
+This episode performence is bad, episode_reward=2356.7644682932173,step=674, tag=0
+This episode performence is bad, episode_reward=2123.556946086388,step=588, tag=0
+This episode performence is good, episode_reward=3260.3352211741408,step=1000,tag=1
+This episode performence is good, episode_reward=3263.9790538849993,step=1000,tag=1
+This episode performence is bad, episode_reward=2310.4294857642512,step=638, tag=0
+This episode performence is good, episode_reward=3254.1582612555576,step=1000,tag=1
+This episode performence is good, episode_reward=3263.404898726407,step=1000,tag=1
+This episode performence is bad, episode_reward=2379.6177616814675,step=664, tag=0
+This episode performence is bad, episode_reward=2118.243737798337,step=586, tag=0
+This episode performence is good, episode_reward=3270.5172389837226,step=1000,tag=1
+This episode performence is good, episode_reward=3247.2610980267355,step=1000,tag=1
+This episode performence is good, episode_reward=3261.3374063281703,step=1000,tag=1
+This episode performence is good, episode_reward=3248.6047485091876,step=1000,tag=1
+This episode performence is bad, episode_reward=3333.0554239754815,step=989, tag=0
+This episode performence is good, episode_reward=3252.1547489162926,step=1000,tag=1
+This episode performence is good, episode_reward=3251.2104140986416,step=1000,tag=1
+This episode performence is good, episode_reward=3258.5695009594333,step=1000,tag=1
+This episode performence is good, episode_reward=3251.7223816000323,step=1000,tag=1
+This episode performence is bad, episode_reward=2425.311819020782,step=675, tag=0
+This episode performence is good, episode_reward=3272.64458310917,step=1000,tag=1
+This episode performence is bad, episode_reward=2620.7666146904803,step=748, tag=0
+This episode performence is good, episode_reward=3258.6995364307245,step=1000,tag=1
+This episode performence is good, episode_reward=3257.550148246425,step=1000,tag=1
+This episode performence is good, episode_reward=3274.2158950337102,step=1000,tag=1
+This episode performence is good, episode_reward=3257.0424875519507,step=1000,tag=1
+This episode performence is good, episode_reward=3278.5435976824297,step=1000,tag=1
+This episode performence is bad, episode_reward=3128.0912739758837,step=904, tag=0
+This episode performence is good, episode_reward=3265.9912073687565,step=1000,tag=1
+This episode performence is good, episode_reward=3260.139740394809,step=1000,tag=1
+This episode performence is good, episode_reward=3251.180040189365,step=1000,tag=1
+This episode performence is bad, episode_reward=2333.193086881585,step=651, tag=0
+This episode performence is good, episode_reward=3258.5056667004624,step=1000,tag=1
+This episode performence is bad, episode_reward=2360.328922522911,step=659, tag=0
+This episode performence is good, episode_reward=3251.699953554709,step=1000,tag=1
+This episode performence is bad, episode_reward=2170.088738023106,step=608, tag=0
+This episode performence is good, episode_reward=3257.822881419487,step=1000,tag=1
+This episode performence is good, episode_reward=3243.881786740089,step=1000,tag=1
+This episode performence is good, episode_reward=3245.3218946455713,step=1000,tag=1
+This episode performence is good, episode_reward=3258.479334792128,step=1000,tag=1
+This episode performence is good, episode_reward=3263.284930124156,step=1000,tag=1
+This episode performence is good, episode_reward=3254.0496814821577,step=1000,tag=1
+This episode performence is good, episode_reward=3255.840874996886,step=1000,tag=1
+This episode performence is good, episode_reward=3258.397611576338,step=1000,tag=1
+This episode performence is good, episode_reward=3251.572426605258,step=1000,tag=1
+This episode performence is good, episode_reward=3250.0833582765936,step=1000,tag=1
+This episode performence is bad, episode_reward=2371.9350276282157,step=682, tag=0
+This episode performence is good, episode_reward=3254.496026765288,step=1000,tag=1
+This episode performence is good, episode_reward=3250.4263540105208,step=1000,tag=1
+This episode performence is good, episode_reward=3262.840884716777,step=1000,tag=1
+This episode performence is good, episode_reward=3249.398265563017,step=1000,tag=1
+This episode performence is good, episode_reward=3255.5360622814583,step=1000,tag=1
+This episode performence is good, episode_reward=3248.890960944965,step=1000,tag=1
+This episode performence is good, episode_reward=3253.3057209055582,step=1000,tag=1
+This episode performence is good, episode_reward=3251.7348985577237,step=1000,tag=1
+This episode performence is good, episode_reward=3252.1363837314516,step=1000,tag=1
+This episode performence is good, episode_reward=3255.0610022856495,step=1000,tag=1
+This episode performence is good, episode_reward=3254.455262569496,step=1000,tag=1
+This episode performence is good, episode_reward=3255.8531091402933,step=1000,tag=1
+This episode performence is good, episode_reward=3250.953758203896,step=1000,tag=1
+This episode performence is good, episode_reward=3264.100505860283,step=1000,tag=1
+This episode performence is good, episode_reward=3258.41486104899,step=1000,tag=1
+This episode performence is good, episode_reward=3254.841929506031,step=1000,tag=1
+This episode performence is good, episode_reward=3261.6534676461015,step=1000,tag=1
+This episode performence is good, episode_reward=3264.686289460928,step=1000,tag=1
+This episode performence is good, episode_reward=3259.465033105985,step=1000,tag=1
+This episode performence is good, episode_reward=3263.933872120902,step=1000,tag=1
+This episode performence is bad, episode_reward=2762.4842721065343,step=774, tag=0
+This episode performence is bad, episode_reward=2359.2197321286685,step=656, tag=0
+This episode performence is good, episode_reward=3250.7045045963882,step=1000,tag=1
+This episode performence is bad, episode_reward=3358.1173726265097,step=968, tag=0
+This episode performence is good, episode_reward=3311.1062508232894,step=1000,tag=1
+This episode performence is good, episode_reward=3258.584098131691,step=1000,tag=1
+This episode performence is good, episode_reward=3256.0447652842854,step=1000,tag=1
+This episode performence is good, episode_reward=3257.8523940191303,step=1000,tag=1
+This episode performence is good, episode_reward=3256.7644031325835,step=1000,tag=1
+This episode performence is good, episode_reward=3338.770050490781,step=1000,tag=1
+This episode performence is good, episode_reward=3255.719668484402,step=1000,tag=1
+This episode performence is good, episode_reward=3271.95943652573,step=1000,tag=1
+This episode performence is bad, episode_reward=2371.4165746362596,step=654, tag=0
+This episode performence is good, episode_reward=3258.4740775098335,step=1000,tag=1
+This episode performence is good, episode_reward=3258.779176855483,step=1000,tag=1
+This episode performence is good, episode_reward=3258.855907008761,step=1000,tag=1
+This episode performence is good, episode_reward=3261.051611178387,step=1000,tag=1
+This episode performence is bad, episode_reward=2393.035715239947,step=686, tag=0
+This episode performence is good, episode_reward=3259.712983667671,step=1000,tag=1
+This episode performence is good, episode_reward=3255.4345151999332,step=1000,tag=1
+This episode performence is bad, episode_reward=2383.08425599596,step=665, tag=0
+This episode performence is good, episode_reward=3252.2769614202025,step=1000,tag=1
+This episode performence is good, episode_reward=3260.5139709615114,step=1000,tag=1
+This episode performence is good, episode_reward=3256.170645685553,step=1000,tag=1
+This episode performence is good, episode_reward=3253.294330811191,step=1000,tag=1
+This episode performence is bad, episode_reward=2822.6448958925284,step=814, tag=0
+This episode performence is good, episode_reward=3251.8575323180658,step=1000,tag=1
+This episode performence is good, episode_reward=3261.2689025071654,step=1000,tag=1
+This episode performence is good, episode_reward=3265.2875111846047,step=1000,tag=1
+This episode performence is good, episode_reward=3257.609860198725,step=1000,tag=1
+This episode performence is bad, episode_reward=2583.3317444905338,step=717, tag=0
+This episode performence is good, episode_reward=3252.771566409764,step=1000,tag=1
+This episode performence is good, episode_reward=3252.4599441291343,step=1000,tag=1
+This episode performence is good, episode_reward=3246.910642333363,step=1000,tag=1
+This episode performence is bad, episode_reward=3084.4920549847557,step=874, tag=0
+This episode performence is bad, episode_reward=2869.5597141126436,step=814, tag=0
+This episode performence is good, episode_reward=3268.617739686983,step=1000,tag=1
+This episode performence is good, episode_reward=3264.253287730087,step=1000,tag=1
+This episode performence is good, episode_reward=3261.004502240356,step=1000,tag=1
+This episode performence is good, episode_reward=3274.7617802945106,step=1000,tag=1
+This episode performence is good, episode_reward=3253.4907386998266,step=1000,tag=1
+This episode performence is good, episode_reward=3250.244708087415,step=1000,tag=1
+This episode performence is good, episode_reward=3286.201785246844,step=1000,tag=1
+This episode performence is good, episode_reward=3266.6153666740497,step=1000,tag=1
+This episode performence is good, episode_reward=3251.885508986932,step=1000,tag=1
+This episode performence is bad, episode_reward=3072.304038589102,step=873, tag=0
+This episode performence is good, episode_reward=3254.234004902022,step=1000,tag=1
+This episode performence is good, episode_reward=3261.6788179716036,step=1000,tag=1
+This episode performence is bad, episode_reward=2116.1607197711396,step=585, tag=0
+This episode performence is good, episode_reward=3253.488165516021,step=1000,tag=1
+This episode performence is good, episode_reward=3256.952610682348,step=1000,tag=1
+This episode performence is good, episode_reward=3263.9089285206746,step=1000,tag=1
+This episode performence is good, episode_reward=3259.1997706172615,step=1000,tag=1
+This episode performence is good, episode_reward=3257.0034654099695,step=1000,tag=1
+This episode performence is bad, episode_reward=2594.687312996646,step=723, tag=0
+This episode performence is good, episode_reward=3257.351512455302,step=1000,tag=1
+This episode performence is bad, episode_reward=2367.434480901697,step=676, tag=0
+This episode performence is good, episode_reward=3252.193597777894,step=1000,tag=1
+This episode performence is good, episode_reward=3265.588271827678,step=1000,tag=1
+This episode performence is good, episode_reward=3251.520572494407,step=1000,tag=1
+This episode performence is good, episode_reward=3257.8502591709744,step=1000,tag=1
+This episode performence is good, episode_reward=3262.5320218331235,step=1000,tag=1
+This episode performence is good, episode_reward=3258.3819897230856,step=1000,tag=1
+This episode performence is good, episode_reward=3255.170580738411,step=1000,tag=1
+This episode performence is good, episode_reward=3258.517725915721,step=1000,tag=1
+This episode performence is good, episode_reward=3269.2052163112235,step=1000,tag=1
+This episode performence is bad, episode_reward=2811.7076211762296,step=810, tag=0
+This episode performence is good, episode_reward=3254.7113912089453,step=1000,tag=1
+This episode performence is good, episode_reward=3254.2643374633176,step=1000,tag=1
+This episode performence is good, episode_reward=3259.63278865718,step=1000,tag=1
+This episode performence is good, episode_reward=3253.9149103753616,step=1000,tag=1
+This episode performence is good, episode_reward=3386.9299209860774,step=1000,tag=1
+This episode performence is good, episode_reward=3252.531471828024,step=1000,tag=1
+This episode performence is good, episode_reward=3254.1297654050095,step=1000,tag=1
+This episode performence is good, episode_reward=3251.921670714543,step=1000,tag=1
+This episode performence is good, episode_reward=3268.481575323925,step=1000,tag=1
+This episode performence is good, episode_reward=3245.483110221547,step=1000,tag=1
+This episode performence is good, episode_reward=3263.997806024453,step=1000,tag=1
+This episode performence is bad, episode_reward=3347.685261420753,step=951, tag=0
+This episode performence is good, episode_reward=3283.5139732254706,step=1000,tag=1
+This episode performence is good, episode_reward=3410.786049475026,step=1000,tag=1
+This episode performence is bad, episode_reward=3080.6249643798365,step=890, tag=0
+This episode performence is good, episode_reward=3247.6679535626668,step=1000,tag=1
+This episode performence is bad, episode_reward=2753.6968084726564,step=767, tag=0
+This episode performence is bad, episode_reward=2538.892431311559,step=709, tag=0
+This episode performence is good, episode_reward=3261.32022346017,step=1000,tag=1
+This episode performence is good, episode_reward=3256.2373303761597,step=1000,tag=1
+This episode performence is good, episode_reward=3256.191124689655,step=1000,tag=1
+This episode performence is good, episode_reward=3253.745531375326,step=1000,tag=1
+This episode performence is bad, episode_reward=2110.850053003158,step=598, tag=0
+This episode performence is good, episode_reward=3248.988022235729,step=1000,tag=1
+This episode performence is good, episode_reward=3256.9800766148614,step=1000,tag=1
+This episode performence is bad, episode_reward=2408.59602902142,step=665, tag=0
+This episode performence is bad, episode_reward=2146.1052342546527,step=604, tag=0
+This episode performence is bad, episode_reward=2802.765894543686,step=787, tag=0
+This episode performence is good, episode_reward=3252.904732976103,step=1000,tag=1
+This episode performence is bad, episode_reward=2609.0204785070187,step=732, tag=0
+This episode performence is good, episode_reward=3255.6824892672553,step=1000,tag=1
+This episode performence is good, episode_reward=3257.5523522074404,step=1000,tag=1
+This episode performence is good, episode_reward=3251.5089495290404,step=1000,tag=1
+This episode performence is good, episode_reward=3259.9878101773684,step=1000,tag=1
+This episode performence is bad, episode_reward=2337.94093592715,step=670, tag=0
+This episode performence is good, episode_reward=3252.092629593377,step=1000,tag=1
+This episode performence is bad, episode_reward=2367.7040406712586,step=673, tag=0
+This episode performence is good, episode_reward=3267.4401445609483,step=1000,tag=1
+This episode performence is good, episode_reward=3247.349820984765,step=1000,tag=1
+This episode performence is good, episode_reward=3266.2213504178108,step=1000,tag=1
+This episode performence is good, episode_reward=3260.2947402731857,step=1000,tag=1
+This episode performence is good, episode_reward=3253.8884690020427,step=1000,tag=1
+This episode performence is good, episode_reward=3257.455041871758,step=1000,tag=1
+This episode performence is bad, episode_reward=2593.2257515616366,step=743, tag=0
+This episode performence is good, episode_reward=3251.1164380496957,step=1000,tag=1
+This episode performence is good, episode_reward=3251.5869756122415,step=1000,tag=1
+This episode performence is good, episode_reward=3273.7044659228713,step=1000,tag=1
+This episode performence is good, episode_reward=3278.444899678223,step=1000,tag=1
+This episode performence is bad, episode_reward=2603.622934852043,step=722, tag=0
+This episode performence is good, episode_reward=3251.4488091430017,step=1000,tag=1
+This episode performence is bad, episode_reward=2180.43810401653,step=618, tag=0
+This episode performence is bad, episode_reward=1921.1307504434628,step=537, tag=0
+This episode performence is good, episode_reward=3260.3395731696664,step=1000,tag=1
+This episode performence is bad, episode_reward=2602.7299146090145,step=729, tag=0
+This episode performence is good, episode_reward=3256.4101396075116,step=1000,tag=1
+This episode performence is good, episode_reward=3257.9461757686,step=1000,tag=1
+This episode performence is good, episode_reward=3250.3846128731307,step=1000,tag=1
+This episode performence is good, episode_reward=3250.1977021566313,step=1000,tag=1
+This episode performence is good, episode_reward=3263.582621515568,step=1000,tag=1
+This episode performence is good, episode_reward=3245.0943861104997,step=1000,tag=1
+This episode performence is good, episode_reward=3251.8359964897145,step=1000,tag=1
+This episode performence is good, episode_reward=3258.9007862939316,step=1000,tag=1
+This episode performence is good, episode_reward=3256.861337033768,step=1000,tag=1
+This episode performence is good, episode_reward=3255.0527050245096,step=1000,tag=1
+This episode performence is good, episode_reward=3249.822761170094,step=1000,tag=1
+This episode performence is good, episode_reward=3254.739353729042,step=1000,tag=1
+This episode performence is bad, episode_reward=2347.5124291201087,step=653, tag=0
+This episode performence is good, episode_reward=3266.7487837074573,step=1000,tag=1
+This episode performence is bad, episode_reward=2366.739148379379,step=661, tag=0
+This episode performence is bad, episode_reward=2106.3034704391803,step=581, tag=0
+This episode performence is good, episode_reward=3258.7096882707865,step=1000,tag=1
+This episode performence is good, episode_reward=3259.5923945272934,step=1000,tag=1
+This episode performence is good, episode_reward=3271.448679104087,step=1000,tag=1
+This episode performence is bad, episode_reward=2179.187546204255,step=604, tag=0
+This episode performence is bad, episode_reward=2140.6048477275713,step=608, tag=0
+This episode performence is good, episode_reward=3253.1211070110294,step=1000,tag=1
+This episode performence is good, episode_reward=3261.272924299832,step=1000,tag=1
+This episode performence is good, episode_reward=3247.071452249131,step=1000,tag=1
+This episode performence is bad, episode_reward=2296.002416477308,step=629, tag=0
+This episode performence is good, episode_reward=3253.3549369633315,step=1000,tag=1
+This episode performence is bad, episode_reward=2723.4348877624043,step=759, tag=0
+This episode performence is good, episode_reward=3256.994327429052,step=1000,tag=1
+This episode performence is good, episode_reward=3255.469258169622,step=1000,tag=1
+This episode performence is good, episode_reward=3262.459409545968,step=1000,tag=1
+This episode performence is good, episode_reward=3247.4050650867784,step=1000,tag=1
+This episode performence is good, episode_reward=3255.2901708582745,step=1000,tag=1
+This episode performence is good, episode_reward=3268.9348642755026,step=1000,tag=1
+This episode performence is good, episode_reward=3252.0473773091717,step=1000,tag=1
+This episode performence is good, episode_reward=3264.8213306921134,step=1000,tag=1
+This episode performence is good, episode_reward=3253.990203585379,step=1000,tag=1
+This episode performence is bad, episode_reward=2755.3698025512604,step=776, tag=0
+This episode performence is good, episode_reward=3259.508447275836,step=1000,tag=1
+This episode performence is good, episode_reward=3251.6435682782817,step=1000,tag=1
+This episode performence is good, episode_reward=3251.6560195992224,step=1000,tag=1
+This episode performence is good, episode_reward=3269.742106007447,step=1000,tag=1
+This episode performence is good, episode_reward=3257.1867433980883,step=1000,tag=1
+This episode performence is bad, episode_reward=2963.316822901056,step=835, tag=0
+This episode performence is bad, episode_reward=2387.6015226791715,step=659, tag=0
+This episode performence is good, episode_reward=3262.6508760311217,step=1000,tag=1
+This episode performence is bad, episode_reward=2209.962071439139,step=605, tag=0
+This episode performence is good, episode_reward=3251.4165623971526,step=1000,tag=1
+This episode performence is good, episode_reward=3254.688453000924,step=1000,tag=1
+This episode performence is good, episode_reward=3260.698368949907,step=1000,tag=1
+This episode performence is good, episode_reward=3256.722174177124,step=1000,tag=1
+This episode performence is good, episode_reward=3266.8262357946683,step=1000,tag=1
+This episode performence is good, episode_reward=3243.8826099891558,step=1000,tag=1
+This episode performence is good, episode_reward=3254.825301453572,step=1000,tag=1
+This episode performence is good, episode_reward=3245.9515871821704,step=1000,tag=1
+This episode performence is good, episode_reward=3268.179253587026,step=1000,tag=1
+This episode performence is good, episode_reward=3255.7581704562513,step=1000,tag=1
+This episode performence is good, episode_reward=3248.062834250073,step=1000,tag=1
+This episode performence is bad, episode_reward=2129.404712328068,step=604, tag=0
+This episode performence is bad, episode_reward=2384.7598267405447,step=677, tag=0
+This episode performence is good, episode_reward=3260.673771704261,step=1000,tag=1
+This episode performence is bad, episode_reward=2570.201808326534,step=708, tag=0
+This episode performence is good, episode_reward=3259.799291751402,step=1000,tag=1
+This episode performence is good, episode_reward=3262.5955857954455,step=1000,tag=1
+This episode performence is good, episode_reward=3245.8515939141425,step=1000,tag=1
+This episode performence is good, episode_reward=3259.7857062936328,step=1000,tag=1
+This episode performence is bad, episode_reward=2155.526577776403,step=604, tag=0
+This episode performence is good, episode_reward=3257.3901900295905,step=1000,tag=1
+This episode performence is bad, episode_reward=2415.771690191313,step=670, tag=0
+This episode performence is bad, episode_reward=2598.8762763927266,step=729, tag=0
+This episode performence is good, episode_reward=3253.1738689447884,step=1000,tag=1
+This episode performence is good, episode_reward=3260.9225434997197,step=1000,tag=1
+This episode performence is bad, episode_reward=2124.0172479513303,step=589, tag=0
+This episode performence is good, episode_reward=3252.115279332039,step=1000,tag=1
+This episode performence is good, episode_reward=3267.1304290799853,step=1000,tag=1
+This episode performence is good, episode_reward=3267.8758334450226,step=1000,tag=1
+This episode performence is good, episode_reward=3257.7605611821223,step=1000,tag=1
+This episode performence is good, episode_reward=3266.6697735752177,step=1000,tag=1
+This episode performence is good, episode_reward=3264.273346391752,step=1000,tag=1
+This episode performence is good, episode_reward=3265.595295185595,step=1000,tag=1
+This episode performence is good, episode_reward=3262.7131354815756,step=1000,tag=1
+This episode performence is good, episode_reward=3269.06217534583,step=1000,tag=1
+This episode performence is good, episode_reward=3254.0188468550823,step=1000,tag=1
+This episode performence is good, episode_reward=3251.2362217875207,step=1000,tag=1
+This episode performence is good, episode_reward=3254.8100926723223,step=1000,tag=1
+This episode performence is bad, episode_reward=3356.0445428928924,step=968, tag=0
+This episode performence is bad, episode_reward=2246.8623443978763,step=617, tag=0
+This episode performence is good, episode_reward=3242.0797474506053,step=1000,tag=1
+This episode performence is good, episode_reward=3385.019998994242,step=1000,tag=1
+This episode performence is good, episode_reward=3249.0573867808525,step=1000,tag=1
+This episode performence is good, episode_reward=3275.899080971337,step=1000,tag=1
+This episode performence is good, episode_reward=3248.385602363926,step=1000,tag=1
+This episode performence is good, episode_reward=3251.777087090596,step=1000,tag=1
+This episode performence is good, episode_reward=3249.45572500852,step=1000,tag=1
+This episode performence is good, episode_reward=3251.612877785425,step=1000,tag=1
+This episode performence is good, episode_reward=3255.708121255035,step=1000,tag=1
+This episode performence is good, episode_reward=3265.0230752345865,step=1000,tag=1
+This episode performence is good, episode_reward=3272.6259710367644,step=1000,tag=1
+This episode performence is good, episode_reward=3283.627362564615,step=1000,tag=1
+This episode performence is bad, episode_reward=2129.9988312759574,step=589, tag=0
+This episode performence is good, episode_reward=3262.2775527944077,step=1000,tag=1
+This episode performence is bad, episode_reward=2851.7472184977414,step=804, tag=0
+This episode performence is bad, episode_reward=3326.474388473044,step=944, tag=0
+This episode performence is good, episode_reward=3255.792159584548,step=1000,tag=1
+This episode performence is good, episode_reward=3256.858221795872,step=1000,tag=1
+This episode performence is good, episode_reward=3271.693108537503,step=1000,tag=1
+This episode performence is good, episode_reward=3257.0101320352405,step=1000,tag=1
+This episode performence is good, episode_reward=3266.9000956362574,step=1000,tag=1
+This episode performence is good, episode_reward=3265.89994069818,step=1000,tag=1
+This episode performence is good, episode_reward=3265.6860886404797,step=1000,tag=1
+This episode performence is bad, episode_reward=2450.4336530091527,step=690, tag=0
+This episode performence is good, episode_reward=3265.635998600816,step=1000,tag=1
+This episode performence is good, episode_reward=3252.293561715773,step=1000,tag=1
+This episode performence is good, episode_reward=3257.706645482056,step=1000,tag=1
+This episode performence is good, episode_reward=3251.7417865109055,step=1000,tag=1
+This episode performence is good, episode_reward=3253.643173591513,step=1000,tag=1
+This episode performence is bad, episode_reward=2243.370288758636,step=617, tag=0
+This episode performence is bad, episode_reward=2162.291151695998,step=608, tag=0
+This episode performence is good, episode_reward=3258.0976590949062,step=1000,tag=1
+This episode performence is good, episode_reward=3259.5670698179624,step=1000,tag=1
+This episode performence is good, episode_reward=3257.7643644237282,step=1000,tag=1
+This episode performence is good, episode_reward=3270.162824274931,step=1000,tag=1
+This episode performence is good, episode_reward=3245.5459287165204,step=1000,tag=1
+This episode performence is good, episode_reward=3260.801769516886,step=1000,tag=1
+This episode performence is bad, episode_reward=2452.4465757245457,step=684, tag=0
+This episode performence is good, episode_reward=3275.9154490375413,step=1000,tag=1
+This episode performence is good, episode_reward=3254.613886949605,step=1000,tag=1
+This episode performence is good, episode_reward=3255.2952177855946,step=1000,tag=1
+This episode performence is good, episode_reward=3253.939537701507,step=1000,tag=1
+This episode performence is good, episode_reward=3254.19663858893,step=1000,tag=1
+This episode performence is good, episode_reward=3251.2491601439424,step=1000,tag=1
+This episode performence is good, episode_reward=3265.390527586445,step=1000,tag=1
+This episode performence is bad, episode_reward=2207.4112832350525,step=616, tag=0
+This episode performence is good, episode_reward=3248.758281918333,step=1000,tag=1
+This episode performence is bad, episode_reward=2212.4903111328804,step=607, tag=0
+This episode performence is good, episode_reward=3403.0594698128502,step=1000,tag=1
+This episode performence is good, episode_reward=3279.3265835932248,step=1000,tag=1
+This episode performence is good, episode_reward=3264.7219373729167,step=1000,tag=1
+This episode performence is good, episode_reward=3284.4786869347477,step=1000,tag=1
+This episode performence is good, episode_reward=3413.7331178052627,step=1000,tag=1
+This episode performence is bad, episode_reward=2609.5454753150293,step=732, tag=0
+This episode performence is good, episode_reward=3260.1834662714914,step=1000,tag=1
+This episode performence is bad, episode_reward=2509.9957526494345,step=695, tag=0
+This episode performence is good, episode_reward=3253.703765087369,step=1000,tag=1
+This episode performence is good, episode_reward=3253.810722301669,step=1000,tag=1
+This episode performence is good, episode_reward=3245.848465681284,step=1000,tag=1
+This episode performence is good, episode_reward=3268.6794527315938,step=1000,tag=1
+This episode performence is good, episode_reward=3250.7567724144587,step=1000,tag=1
+This episode performence is good, episode_reward=3260.3666725487533,step=1000,tag=1
+This episode performence is good, episode_reward=3263.7204569171176,step=1000,tag=1
+This episode performence is good, episode_reward=3258.9795665586903,step=1000,tag=1
+This episode performence is good, episode_reward=3251.4268659313643,step=1000,tag=1
+This episode performence is good, episode_reward=3262.4625989333654,step=1000,tag=1
+This episode performence is good, episode_reward=3260.076946639359,step=1000,tag=1
+This episode performence is bad, episode_reward=2854.4692341520654,step=804, tag=0
+This episode performence is good, episode_reward=3256.8328539895465,step=1000,tag=1
+This episode performence is good, episode_reward=3262.9617205039885,step=1000,tag=1
+This episode performence is good, episode_reward=3260.1132639122475,step=1000,tag=1
+This episode performence is good, episode_reward=3401.628234912136,step=1000,tag=1
+This episode performence is good, episode_reward=3252.1264756741125,step=1000,tag=1
+This episode performence is bad, episode_reward=2132.39186638558,step=607, tag=0
+This episode performence is good, episode_reward=3259.5285594525876,step=1000,tag=1
+This episode performence is good, episode_reward=3250.7043932466563,step=1000,tag=1
+This episode performence is good, episode_reward=3250.980292189628,step=1000,tag=1
+This episode performence is good, episode_reward=3256.790132625768,step=1000,tag=1
+This episode performence is good, episode_reward=3250.540281470038,step=1000,tag=1
+This episode performence is good, episode_reward=3254.188501887689,step=1000,tag=1
+This episode performence is good, episode_reward=3260.804122823918,step=1000,tag=1
+This episode performence is good, episode_reward=3257.935971628965,step=1000,tag=1
+This episode performence is good, episode_reward=3260.4385479328325,step=1000,tag=1
+This episode performence is bad, episode_reward=2380.184972309824,step=680, tag=0
+This episode performence is good, episode_reward=3263.667096619543,step=1000,tag=1
+This episode performence is good, episode_reward=3260.2800477259866,step=1000,tag=1
+This episode performence is good, episode_reward=3260.192860402228,step=1000,tag=1
+This episode performence is good, episode_reward=3261.578443899455,step=1000,tag=1
+This episode performence is good, episode_reward=3250.0902678573098,step=1000,tag=1
+This episode performence is bad, episode_reward=2163.9516400192624,step=612, tag=0
+This episode performence is bad, episode_reward=2524.6106190504797,step=700, tag=0
+This episode performence is good, episode_reward=3261.030714805824,step=1000,tag=1
+This episode performence is good, episode_reward=3262.784872952212,step=1000,tag=1
+This episode performence is bad, episode_reward=2777.6486238924444,step=803, tag=0
+This episode performence is bad, episode_reward=2225.6981315340104,step=621, tag=0
+This episode performence is good, episode_reward=3258.113508181065,step=1000,tag=1
+This episode performence is good, episode_reward=3254.0293307902352,step=1000,tag=1
+This episode performence is bad, episode_reward=2132.4324735980954,step=608, tag=0
+This episode performence is bad, episode_reward=2307.4367277265237,step=637, tag=0
+This episode performence is good, episode_reward=3258.0775215288077,step=1000,tag=1
+This episode performence is good, episode_reward=3278.965770853884,step=1000,tag=1
+This episode performence is bad, episode_reward=2247.3289983397553,step=624, tag=0
+This episode performence is good, episode_reward=3260.041876017877,step=1000,tag=1
+This episode performence is good, episode_reward=3258.3679282005246,step=1000,tag=1
+This episode performence is good, episode_reward=3257.3702886830206,step=1000,tag=1
+This episode performence is good, episode_reward=3258.8291825883475,step=1000,tag=1
+This episode performence is good, episode_reward=3251.2407389746836,step=1000,tag=1
+This episode performence is good, episode_reward=3250.6357397233455,step=1000,tag=1
+This episode performence is good, episode_reward=3255.1013167738224,step=1000,tag=1
+This episode performence is good, episode_reward=3269.3563445580617,step=1000,tag=1
+This episode performence is good, episode_reward=3261.3597356951154,step=1000,tag=1
+This episode performence is good, episode_reward=3257.343557491463,step=1000,tag=1
+This episode performence is good, episode_reward=3249.8055010966623,step=1000,tag=1
+This episode performence is good, episode_reward=3262.024947551141,step=1000,tag=1
+This episode performence is good, episode_reward=3280.633034923035,step=1000,tag=1
+This episode performence is good, episode_reward=3260.9586485932136,step=1000,tag=1
+This episode performence is good, episode_reward=3256.6148969491733,step=1000,tag=1
+This episode performence is good, episode_reward=3260.6556287360036,step=1000,tag=1
+This episode performence is good, episode_reward=3257.992777177678,step=1000,tag=1
+This episode performence is good, episode_reward=3250.6490237816365,step=1000,tag=1
+This episode performence is good, episode_reward=3256.878100025272,step=1000,tag=1
+This episode performence is good, episode_reward=3244.930026630032,step=1000,tag=1
+This episode performence is good, episode_reward=3254.3528651503366,step=1000,tag=1
+This episode performence is good, episode_reward=3259.1698069030604,step=1000,tag=1
+This episode performence is good, episode_reward=3257.628778762901,step=1000,tag=1
+This episode performence is bad, episode_reward=2343.747722304161,step=650, tag=0
+This episode performence is good, episode_reward=3272.6492419451424,step=1000,tag=1
+This episode performence is good, episode_reward=3251.8631716449026,step=1000,tag=1
+This episode performence is good, episode_reward=3254.9516604315445,step=1000,tag=1
+This episode performence is good, episode_reward=3354.6058761447816,step=1000,tag=1
+This episode performence is good, episode_reward=3255.528975374372,step=1000,tag=1
+This episode performence is good, episode_reward=3250.7764937025563,step=1000,tag=1
+This episode performence is good, episode_reward=3259.217318004001,step=1000,tag=1
+This episode performence is bad, episode_reward=2605.0634778045974,step=727, tag=0
+This episode performence is good, episode_reward=3259.0915026386956,step=1000,tag=1
+This episode performence is good, episode_reward=3253.3972619635265,step=1000,tag=1
+This episode performence is bad, episode_reward=2516.1016945505735,step=695, tag=0
+This episode performence is good, episode_reward=3257.4843180863495,step=1000,tag=1
+This episode performence is good, episode_reward=3262.8940105391875,step=1000,tag=1
+This episode performence is bad, episode_reward=2156.6812868717734,step=610, tag=0
+This episode performence is good, episode_reward=3264.4991750915465,step=1000,tag=1
+This episode performence is bad, episode_reward=2313.6358054449743,step=644, tag=0
+This episode performence is good, episode_reward=3247.0979141727908,step=1000,tag=1
+This episode performence is good, episode_reward=3256.32853777731,step=1000,tag=1
+This episode performence is good, episode_reward=3249.98971734808,step=1000,tag=1
+This episode performence is good, episode_reward=3251.249989845079,step=1000,tag=1
+This episode performence is good, episode_reward=3258.21870845107,step=1000,tag=1
+This episode performence is good, episode_reward=3259.228744606509,step=1000,tag=1
+This episode performence is good, episode_reward=3271.377120480957,step=1000,tag=1
+This episode performence is good, episode_reward=3251.211920411884,step=1000,tag=1
+This episode performence is good, episode_reward=3260.709089690283,step=1000,tag=1
+This episode performence is good, episode_reward=3264.38651894002,step=1000,tag=1
+This episode performence is good, episode_reward=3258.5300434876276,step=1000,tag=1
+This episode performence is good, episode_reward=3249.58713484002,step=1000,tag=1
+This episode performence is bad, episode_reward=2611.8289203207373,step=721, tag=0
+This episode performence is good, episode_reward=3253.177534718764,step=1000,tag=1
+This episode performence is bad, episode_reward=2161.5011486164235,step=612, tag=0
+This episode performence is bad, episode_reward=2349.8194926555498,step=644, tag=0
+This episode performence is good, episode_reward=3255.3515621330766,step=1000,tag=1
+This episode performence is good, episode_reward=3271.6518264893034,step=1000,tag=1
+This episode performence is bad, episode_reward=2187.7527790162217,step=601, tag=0
+This episode performence is bad, episode_reward=2375.393512900534,step=679, tag=0
+This episode performence is good, episode_reward=3269.8887548316047,step=1000,tag=1
+This episode performence is bad, episode_reward=2192.7783505547827,step=607, tag=0
+This episode performence is good, episode_reward=3255.457962318546,step=1000,tag=1
+This episode performence is good, episode_reward=3252.287300463525,step=1000,tag=1
+This episode performence is good, episode_reward=3257.663972656835,step=1000,tag=1
+This episode performence is good, episode_reward=3252.5506945611164,step=1000,tag=1
+This episode performence is good, episode_reward=3256.261995833036,step=1000,tag=1
+This episode performence is good, episode_reward=3268.1282443324603,step=1000,tag=1
+This episode performence is bad, episode_reward=2385.095165716401,step=676, tag=0
+This episode performence is bad, episode_reward=2363.9921256063158,step=646, tag=0
+This episode performence is good, episode_reward=3256.8272256142386,step=1000,tag=1
+This episode performence is good, episode_reward=3260.9686224750167,step=1000,tag=1
+This episode performence is good, episode_reward=3256.190792151363,step=1000,tag=1
+This episode performence is good, episode_reward=3271.257407075676,step=1000,tag=1
+This episode performence is good, episode_reward=3248.8624494160595,step=1000,tag=1
+This episode performence is bad, episode_reward=2117.789130455344,step=598, tag=0
+This episode performence is good, episode_reward=3262.7548193888206,step=1000,tag=1
+This episode performence is good, episode_reward=3257.9293950926613,step=1000,tag=1
+This episode performence is good, episode_reward=3254.901759894225,step=1000,tag=1
+This episode performence is good, episode_reward=3259.9566035579855,step=1000,tag=1
+This episode performence is good, episode_reward=3257.364035670984,step=1000,tag=1
+This episode performence is good, episode_reward=3244.16817883324,step=1000,tag=1
+This episode performence is bad, episode_reward=2431.327040522215,step=675, tag=0
+This episode performence is bad, episode_reward=3151.8154444865067,step=892, tag=0
+This episode performence is good, episode_reward=3248.0103544760623,step=1000,tag=1
+This episode performence is bad, episode_reward=2178.5224086746375,step=604, tag=0
+This episode performence is bad, episode_reward=2773.5138796805554,step=774, tag=0
+This episode performence is good, episode_reward=3242.7751935185406,step=1000,tag=1
+This episode performence is good, episode_reward=3249.3888776735685,step=1000,tag=1
+This episode performence is good, episode_reward=3259.6384799891116,step=1000,tag=1
+This episode performence is good, episode_reward=3252.1945992693245,step=1000,tag=1
+This episode performence is bad, episode_reward=2812.5216558907605,step=787, tag=0
+This episode performence is good, episode_reward=3253.2179893703274,step=1000,tag=1
+This episode performence is good, episode_reward=3247.9565838586286,step=1000,tag=1
+This episode performence is good, episode_reward=3259.8897361764425,step=1000,tag=1
+This episode performence is good, episode_reward=3246.9143420526602,step=1000,tag=1
+This episode performence is good, episode_reward=3253.0773097007964,step=1000,tag=1
+This episode performence is good, episode_reward=3255.6158701544127,step=1000,tag=1
+This episode performence is good, episode_reward=3286.1272252668446,step=1000,tag=1
+This episode performence is bad, episode_reward=2186.2729101060036,step=600, tag=0
+This episode performence is good, episode_reward=3264.0567392690064,step=1000,tag=1
+This episode performence is good, episode_reward=3351.6854839270422,step=1000,tag=1
+This episode performence is good, episode_reward=3285.8453956289136,step=1000,tag=1
+This episode performence is bad, episode_reward=2599.036600043189,step=747, tag=0
+This episode performence is bad, episode_reward=2312.2372142820914,step=634, tag=0
+This episode performence is good, episode_reward=3251.7298964716624,step=1000,tag=1
+This episode performence is good, episode_reward=3259.005803724745,step=1000,tag=1
+This episode performence is good, episode_reward=3257.0362394174513,step=1000,tag=1
+This episode performence is good, episode_reward=3252.4845558619895,step=1000,tag=1
+This episode performence is good, episode_reward=3253.796592519309,step=1000,tag=1
+This episode performence is bad, episode_reward=2370.4867605195377,step=653, tag=0
+This episode performence is good, episode_reward=3264.280950975746,step=1000,tag=1
+This episode performence is good, episode_reward=3250.2324094573887,step=1000,tag=1
+This episode performence is good, episode_reward=3255.8539937580217,step=1000,tag=1
+This episode performence is bad, episode_reward=2318.8813418285945,step=644, tag=0
+This episode performence is good, episode_reward=3283.7917046649595,step=1000,tag=1
+This episode performence is bad, episode_reward=2195.033230092944,step=615, tag=0
+This episode performence is good, episode_reward=3256.7448406241942,step=1000,tag=1
+This episode performence is good, episode_reward=3247.65153451913,step=1000,tag=1
+This episode performence is good, episode_reward=3256.6610734883266,step=1000,tag=1
+This episode performence is bad, episode_reward=2456.5164836985323,step=701, tag=0
+This episode performence is good, episode_reward=3248.4958941295718,step=1000,tag=1
+This episode performence is good, episode_reward=3255.3877303566796,step=1000,tag=1
+This episode performence is good, episode_reward=3256.9595270192813,step=1000,tag=1
+This episode performence is good, episode_reward=3257.099726338159,step=1000,tag=1
+This episode performence is good, episode_reward=3254.967842140385,step=1000,tag=1
+This episode performence is good, episode_reward=3258.382373764541,step=1000,tag=1
+This episode performence is bad, episode_reward=2707.0574477673777,step=765, tag=0
+This episode performence is good, episode_reward=3250.3690911043814,step=1000,tag=1
+This episode performence is good, episode_reward=3262.114744097516,step=1000,tag=1
+This episode performence is good, episode_reward=3398.2230566920075,step=1000,tag=1
+This episode performence is good, episode_reward=3257.2712138715233,step=1000,tag=1
+This episode performence is bad, episode_reward=3399.7049106287077,step=963, tag=0
+This episode performence is bad, episode_reward=2352.2804485530883,step=647, tag=0
+This episode performence is good, episode_reward=3254.660273240873,step=1000,tag=1
+This episode performence is good, episode_reward=3265.4927380166273,step=1000,tag=1
+This episode performence is bad, episode_reward=2127.646060804749,step=595, tag=0
+This episode performence is good, episode_reward=3263.6947306761494,step=1000,tag=1
+This episode performence is bad, episode_reward=2122.761316064413,step=630, tag=0
+This episode performence is good, episode_reward=3256.9217640152856,step=1000,tag=1
+This episode performence is good, episode_reward=3258.2112328922913,step=1000,tag=1
+This episode performence is bad, episode_reward=3352.912498836494,step=973, tag=0
+This episode performence is good, episode_reward=3254.687095690089,step=1000,tag=1
+This episode performence is bad, episode_reward=2117.8278555947722,step=584, tag=0
+This episode performence is good, episode_reward=3252.738863179063,step=1000,tag=1
+This episode performence is good, episode_reward=3259.9266770328536,step=1000,tag=1
+This episode performence is good, episode_reward=3256.482318572762,step=1000,tag=1
+This episode performence is good, episode_reward=3258.781234956054,step=1000,tag=1
+This episode performence is good, episode_reward=3254.9025606233963,step=1000,tag=1
+This episode performence is bad, episode_reward=2120.4806195455103,step=589, tag=0
+This episode performence is bad, episode_reward=2329.663076028236,step=639, tag=0
+This episode performence is good, episode_reward=3261.5210407734544,step=1000,tag=1
+This episode performence is bad, episode_reward=1882.7212959740182,step=566, tag=0
+This episode performence is good, episode_reward=3264.910263293947,step=1000,tag=1
+This episode performence is good, episode_reward=3259.6288221663717,step=1000,tag=1
+This episode performence is good, episode_reward=3259.390776183221,step=1000,tag=1
+This episode performence is bad, episode_reward=2689.0912470041458,step=741, tag=0
+This episode performence is bad, episode_reward=2098.02748716058,step=579, tag=0
+This episode performence is good, episode_reward=3255.9878975023644,step=1000,tag=1
+This episode performence is good, episode_reward=3256.289543311988,step=1000,tag=1
+This episode performence is bad, episode_reward=2370.2194149094585,step=703, tag=0
+This episode performence is bad, episode_reward=2169.780641027325,step=601, tag=0
+This episode performence is bad, episode_reward=2208.463743182596,step=621, tag=0
+This episode performence is bad, episode_reward=2340.5515506980987,step=650, tag=0
+This episode performence is good, episode_reward=3246.571641339465,step=1000,tag=1
+This episode performence is bad, episode_reward=2319.0971005924825,step=646, tag=0
+This episode performence is good, episode_reward=3259.435652356736,step=1000,tag=1
+This episode performence is bad, episode_reward=2157.565198165102,step=616, tag=0
+This episode performence is good, episode_reward=3257.4795878645714,step=1000,tag=1
+This episode performence is good, episode_reward=3260.7097854054923,step=1000,tag=1
+This episode performence is good, episode_reward=3251.008354426217,step=1000,tag=1
+This episode performence is good, episode_reward=3302.484046495441,step=1000,tag=1
+This episode performence is good, episode_reward=3255.246768895676,step=1000,tag=1
+This episode performence is good, episode_reward=3267.241952529412,step=1000,tag=1
+This episode performence is good, episode_reward=3250.8621680871406,step=1000,tag=1
+This episode performence is good, episode_reward=3261.8618173392238,step=1000,tag=1
+This episode performence is good, episode_reward=3316.0901175203653,step=1000,tag=1
+This episode performence is good, episode_reward=3259.245062764437,step=1000,tag=1
+This episode performence is bad, episode_reward=2425.487241057602,step=673, tag=0
+This episode performence is good, episode_reward=3263.652978355438,step=1000,tag=1
+This episode performence is bad, episode_reward=2113.188898635138,step=592, tag=0
+This episode performence is bad, episode_reward=2337.345125069358,step=646, tag=0
+This episode performence is good, episode_reward=3246.6728466713457,step=1000,tag=1
+This episode performence is good, episode_reward=3261.2901888280253,step=1000,tag=1
+This episode performence is good, episode_reward=3257.213103866774,step=1000,tag=1
+This episode performence is good, episode_reward=3250.7407107934414,step=1000,tag=1
+This episode performence is good, episode_reward=3256.606198931063,step=1000,tag=1
+This episode performence is good, episode_reward=3261.3316727168262,step=1000,tag=1
+This episode performence is good, episode_reward=3263.8042588758994,step=1000,tag=1
+This episode performence is bad, episode_reward=2372.265504233451,step=682, tag=0
+This episode performence is good, episode_reward=3246.7056757495698,step=1000,tag=1
+This episode performence is good, episode_reward=3254.1517778190937,step=1000,tag=1
+This episode performence is good, episode_reward=3263.7006302740256,step=1000,tag=1
+This episode performence is good, episode_reward=3244.1683941353676,step=1000,tag=1
+This episode performence is good, episode_reward=3249.5694818465076,step=1000,tag=1
+This episode performence is good, episode_reward=3273.0442238437495,step=1000,tag=1
+This episode performence is good, episode_reward=3254.9041079623485,step=1000,tag=1
+This episode performence is good, episode_reward=3263.3878727793617,step=1000,tag=1
+This episode performence is bad, episode_reward=2446.55697822255,step=677, tag=0
+This episode performence is bad, episode_reward=2155.294153751705,step=608, tag=0
+This episode performence is good, episode_reward=3254.719755326944,step=1000,tag=1
+This episode performence is good, episode_reward=3269.462035962059,step=1000,tag=1
+This episode performence is good, episode_reward=3247.597929068909,step=1000,tag=1
+This episode performence is good, episode_reward=3251.9742530671087,step=1000,tag=1
+This episode performence is bad, episode_reward=3346.850567454994,step=964, tag=0
+This episode performence is good, episode_reward=3267.3333191459665,step=1000,tag=1
+This episode performence is bad, episode_reward=2295.5654948186,step=630, tag=0
+This episode performence is good, episode_reward=3276.498955101199,step=1000,tag=1
+This episode performence is good, episode_reward=3313.9556164237715,step=1000,tag=1
+This episode performence is good, episode_reward=3402.849416935441,step=1000,tag=1
+This episode performence is bad, episode_reward=2228.093815275163,step=615, tag=0
+This episode performence is good, episode_reward=3258.7430829624204,step=1000,tag=1
+This episode performence is good, episode_reward=3268.0928353791237,step=1000,tag=1
+actual_data_num=1000, good_count=743, bad_count=257

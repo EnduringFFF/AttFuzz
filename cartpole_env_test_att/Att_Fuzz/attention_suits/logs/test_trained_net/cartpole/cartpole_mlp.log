@@ -1,0 +1,43 @@
+###########################
+###### testing start ######
+###########################
+############################ env_seed:555  org_ep_reward:300.0 ############################
+###### noise degree 3 ######
+mode:True, noise_degree:3, mean_reward:182.0
+mode:False, noise_degree:3, mean_reward:36.0
+###### noise degree 2 ######
+mode:True, noise_degree:2, mean_reward:300.0
+mode:False, noise_degree:2, mean_reward:300.0
+###### noise degree 1 ######
+mode:True, noise_degree:1, mean_reward:300.0
+mode:False, noise_degree:1, mean_reward:300.0
+############################ env_seed:666  org_ep_reward:300.0 ############################
+###### noise degree 3 ######
+mode:True, noise_degree:3, mean_reward:213.0
+mode:False, noise_degree:3, mean_reward:300.0
+###### noise degree 2 ######
+mode:True, noise_degree:2, mean_reward:300.0
+mode:False, noise_degree:2, mean_reward:300.0
+###### noise degree 1 ######
+mode:True, noise_degree:1, mean_reward:300.0
+mode:False, noise_degree:1, mean_reward:300.0
+############################ env_seed:888  org_ep_reward:300.0 ############################
+###### noise degree 3 ######
+mode:True, noise_degree:3, mean_reward:300.0
+mode:False, noise_degree:3, mean_reward:300.0
+###### noise degree 2 ######
+mode:True, noise_degree:2, mean_reward:300.0
+mode:False, noise_degree:2, mean_reward:300.0
+###### noise degree 1 ######
+mode:True, noise_degree:1, mean_reward:300.0
+mode:False, noise_degree:1, mean_reward:300.0
+############################ env_seed:999  org_ep_reward:300.0 ############################
+###### noise degree 3 ######
+mode:True, noise_degree:3, mean_reward:219.0
+mode:False, noise_degree:3, mean_reward:300.0
+###### noise degree 2 ######
+mode:True, noise_degree:2, mean_reward:300.0
+mode:False, noise_degree:2, mean_reward:300.0
+###### noise degree 1 ######
+mode:True, noise_degree:1, mean_reward:300.0
+mode:False, noise_degree:1, mean_reward:300.0

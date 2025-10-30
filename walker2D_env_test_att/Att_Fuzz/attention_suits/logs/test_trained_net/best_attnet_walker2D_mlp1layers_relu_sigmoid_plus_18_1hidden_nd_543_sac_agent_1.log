@@ -1,0 +1,12 @@
+###########################
+###### testing start ######
+###########################
+###################### noise_degree:5 #######################
+noise_degree:5, mode:True, mean_reward:301.85629801426546
+noise_degree:5, mode:False, mean_reward:415.20654442351326
+###################### noise_degree:4 #######################
+noise_degree:4, mode:True, mean_reward:461.6378161011933
+noise_degree:4, mode:False, mean_reward:827.2287516236788
+###################### noise_degree:3 #######################
+noise_degree:3, mode:True, mean_reward:1051.9283250268766
+noise_degree:3, mode:False, mean_reward:1882.621584827552

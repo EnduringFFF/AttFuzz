@@ -1,0 +1,1004 @@
+###########################
+### collecting start ###
+###########################
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=356.0,step=356, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=324.0,step=324, tag=0
+This episode performence is bad, episode_reward=280.0,step=280, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=389.0,step=389, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=343.0,step=343, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=301.0,step=301, tag=0
+This episode performence is bad, episode_reward=314.0,step=314, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=331.0,step=331, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=321.0,step=321, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=376.0,step=376, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=330.0,step=330, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=336.0,step=336, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=335.0,step=335, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=316.0,step=316, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=343.0,step=343, tag=0
+This episode performence is bad, episode_reward=309.0,step=309, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=345.0,step=345, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=350.0,step=350, tag=0
+This episode performence is bad, episode_reward=327.0,step=327, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=314.0,step=314, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=286.0,step=286, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=299.0,step=299, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=337.0,step=337, tag=0
+This episode performence is bad, episode_reward=292.0,step=292, tag=0
+This episode performence is bad, episode_reward=326.0,step=326, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=326.0,step=326, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=313.0,step=313, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=346.0,step=346, tag=0
+This episode performence is bad, episode_reward=292.0,step=292, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=377.0,step=377, tag=0
+This episode performence is bad, episode_reward=319.0,step=319, tag=0
+This episode performence is bad, episode_reward=393.0,step=393, tag=0
+This episode performence is bad, episode_reward=300.0,step=300, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=281.0,step=281, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=345.0,step=345, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=301.0,step=301, tag=0
+This episode performence is bad, episode_reward=376.0,step=376, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=387.0,step=387, tag=0
+This episode performence is bad, episode_reward=286.0,step=286, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=362.0,step=362, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=333.0,step=333, tag=0
+This episode performence is bad, episode_reward=313.0,step=313, tag=0
+This episode performence is bad, episode_reward=341.0,step=341, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=340.0,step=340, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=330.0,step=330, tag=0
+This episode performence is bad, episode_reward=310.0,step=310, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=300.0,step=300, tag=0
+This episode performence is bad, episode_reward=317.0,step=317, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=323.0,step=323, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=327.0,step=327, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=317.0,step=317, tag=0
+This episode performence is bad, episode_reward=337.0,step=337, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=333.0,step=333, tag=0
+This episode performence is bad, episode_reward=306.0,step=306, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=371.0,step=371, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=393.0,step=393, tag=0
+This episode performence is bad, episode_reward=356.0,step=356, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=349.0,step=349, tag=0
+This episode performence is bad, episode_reward=323.0,step=323, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=309.0,step=309, tag=0
+This episode performence is bad, episode_reward=346.0,step=346, tag=0
+This episode performence is bad, episode_reward=295.0,step=295, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=306.0,step=306, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=321.0,step=321, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=328.0,step=328, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=384.0,step=384, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=401.0,step=401, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=314.0,step=314, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=340.0,step=340, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=280.0,step=280, tag=0
+This episode performence is bad, episode_reward=351.0,step=351, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=367.0,step=367, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=346.0,step=346, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=417.0,step=417, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=343.0,step=343, tag=0
+This episode performence is bad, episode_reward=308.0,step=308, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=303.0,step=303, tag=0
+This episode performence is bad, episode_reward=371.0,step=371, tag=0
+This episode performence is bad, episode_reward=342.0,step=342, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=374.0,step=374, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=341.0,step=341, tag=0
+This episode performence is bad, episode_reward=353.0,step=353, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=337.0,step=337, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=286.0,step=286, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=303.0,step=303, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=313.0,step=313, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=319.0,step=319, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=403.0,step=403, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=383.0,step=383, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=320.0,step=320, tag=0
+This episode performence is bad, episode_reward=295.0,step=295, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=345.0,step=345, tag=0
+This episode performence is bad, episode_reward=325.0,step=325, tag=0
+This episode performence is bad, episode_reward=410.0,step=410, tag=0
+This episode performence is bad, episode_reward=320.0,step=320, tag=0
+This episode performence is bad, episode_reward=358.0,step=358, tag=0
+This episode performence is bad, episode_reward=298.0,step=298, tag=0
+This episode performence is bad, episode_reward=332.0,step=332, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=334.0,step=334, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=309.0,step=309, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=367.0,step=367, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=360.0,step=360, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=346.0,step=346, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=322.0,step=322, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=403.0,step=403, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=379.0,step=379, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=321.0,step=321, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=351.0,step=351, tag=0
+This episode performence is bad, episode_reward=360.0,step=360, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=307.0,step=307, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=373.0,step=373, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=359.0,step=359, tag=0
+This episode performence is bad, episode_reward=366.0,step=366, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=327.0,step=327, tag=0
+This episode performence is bad, episode_reward=371.0,step=371, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=346.0,step=346, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=356.0,step=356, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=329.0,step=329, tag=0
+This episode performence is bad, episode_reward=385.0,step=385, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=305.0,step=305, tag=0
+This episode performence is bad, episode_reward=322.0,step=322, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=310.0,step=310, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=313.0,step=313, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=377.0,step=377, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=324.0,step=324, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=333.0,step=333, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=349.0,step=349, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=374.0,step=374, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=323.0,step=323, tag=0
+This episode performence is bad, episode_reward=324.0,step=324, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=324.0,step=324, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=342.0,step=342, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=343.0,step=343, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=357.0,step=357, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=339.0,step=339, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=319.0,step=319, tag=0
+This episode performence is bad, episode_reward=285.0,step=285, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=342.0,step=342, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=382.0,step=382, tag=0
+This episode performence is bad, episode_reward=339.0,step=339, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=277.0,step=277, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=319.0,step=319, tag=0
+This episode performence is bad, episode_reward=323.0,step=323, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=309.0,step=309, tag=0
+This episode performence is bad, episode_reward=379.0,step=379, tag=0
+This episode performence is bad, episode_reward=321.0,step=321, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=348.0,step=348, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=326.0,step=326, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=346.0,step=346, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=359.0,step=359, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=318.0,step=318, tag=0
+This episode performence is bad, episode_reward=323.0,step=323, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=385.0,step=385, tag=0
+This episode performence is bad, episode_reward=300.0,step=300, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=284.0,step=284, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=391.0,step=391, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=312.0,step=312, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=335.0,step=335, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=362.0,step=362, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=315.0,step=315, tag=0
+This episode performence is bad, episode_reward=329.0,step=329, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=310.0,step=310, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=372.0,step=372, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=396.0,step=396, tag=0
+This episode performence is bad, episode_reward=296.0,step=296, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=317.0,step=317, tag=0
+This episode performence is bad, episode_reward=303.0,step=303, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=357.0,step=357, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=385.0,step=385, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=306.0,step=306, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=364.0,step=364, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=330.0,step=330, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=328.0,step=328, tag=0
+This episode performence is bad, episode_reward=281.0,step=281, tag=0
+This episode performence is bad, episode_reward=387.0,step=387, tag=0
+This episode performence is bad, episode_reward=308.0,step=308, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=298.0,step=298, tag=0
+This episode performence is bad, episode_reward=319.0,step=319, tag=0
+This episode performence is bad, episode_reward=296.0,step=296, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=372.0,step=372, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=343.0,step=343, tag=0
+This episode performence is bad, episode_reward=329.0,step=329, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=350.0,step=350, tag=0
+This episode performence is bad, episode_reward=350.0,step=350, tag=0
+This episode performence is bad, episode_reward=347.0,step=347, tag=0
+This episode performence is bad, episode_reward=336.0,step=336, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=357.0,step=357, tag=0
+This episode performence is bad, episode_reward=347.0,step=347, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=344.0,step=344, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=402.0,step=402, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=355.0,step=355, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=374.0,step=374, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=345.0,step=345, tag=0
+This episode performence is bad, episode_reward=317.0,step=317, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=309.0,step=309, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=318.0,step=318, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=368.0,step=368, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=363.0,step=363, tag=0
+This episode performence is bad, episode_reward=315.0,step=315, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=312.0,step=312, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=352.0,step=352, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=313.0,step=313, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=313.0,step=313, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=377.0,step=377, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=290.0,step=290, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=309.0,step=309, tag=0
+This episode performence is bad, episode_reward=332.0,step=332, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=343.0,step=343, tag=0
+This episode performence is bad, episode_reward=340.0,step=340, tag=0
+This episode performence is bad, episode_reward=315.0,step=315, tag=0
+This episode performence is bad, episode_reward=348.0,step=348, tag=0
+This episode performence is bad, episode_reward=312.0,step=312, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=307.0,step=307, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=316.0,step=316, tag=0
+This episode performence is bad, episode_reward=337.0,step=337, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=317.0,step=317, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=308.0,step=308, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=303.0,step=303, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=307.0,step=307, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=404.0,step=404, tag=0
+This episode performence is bad, episode_reward=347.0,step=347, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=390.0,step=390, tag=0
+This episode performence is bad, episode_reward=338.0,step=338, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=339.0,step=339, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=343.0,step=343, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=360.0,step=360, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=332.0,step=332, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=334.0,step=334, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=342.0,step=342, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=341.0,step=341, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=337.0,step=337, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=346.0,step=346, tag=0
+This episode performence is bad, episode_reward=324.0,step=324, tag=0
+This episode performence is bad, episode_reward=361.0,step=361, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=352.0,step=352, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=398.0,step=398, tag=0
+This episode performence is bad, episode_reward=379.0,step=379, tag=0
+This episode performence is bad, episode_reward=325.0,step=325, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=350.0,step=350, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=334.0,step=334, tag=0
+This episode performence is bad, episode_reward=298.0,step=298, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=352.0,step=352, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=320.0,step=320, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=380.0,step=380, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=295.0,step=295, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=334.0,step=334, tag=0
+This episode performence is bad, episode_reward=327.0,step=327, tag=0
+This episode performence is bad, episode_reward=405.0,step=405, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=362.0,step=362, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=300.0,step=300, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=339.0,step=339, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=327.0,step=327, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=316.0,step=316, tag=0
+This episode performence is bad, episode_reward=372.0,step=372, tag=0
+This episode performence is bad, episode_reward=336.0,step=336, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=361.0,step=361, tag=0
+This episode performence is bad, episode_reward=275.0,step=275, tag=0
+This episode performence is bad, episode_reward=362.0,step=362, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=383.0,step=383, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=307.0,step=307, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=321.0,step=321, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=396.0,step=396, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=335.0,step=335, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=363.0,step=363, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=315.0,step=315, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=377.0,step=377, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=378.0,step=378, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=348.0,step=348, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=377.0,step=377, tag=0
+This episode performence is bad, episode_reward=357.0,step=357, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=319.0,step=319, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=381.0,step=381, tag=0
+This episode performence is bad, episode_reward=348.0,step=348, tag=0
+This episode performence is bad, episode_reward=350.0,step=350, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=321.0,step=321, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=346.0,step=346, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=400.0,step=400, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=389.0,step=389, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=369.0,step=369, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=337.0,step=337, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=305.0,step=305, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=342.0,step=342, tag=0
+This episode performence is bad, episode_reward=321.0,step=321, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is bad, episode_reward=303.0,step=303, tag=0
+This episode performence is bad, episode_reward=395.0,step=395, tag=0
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+This episode performence is good, episode_reward=450.0,step=450,tag=1
+actual_data_num=1000, good_count=715, bad_count=285

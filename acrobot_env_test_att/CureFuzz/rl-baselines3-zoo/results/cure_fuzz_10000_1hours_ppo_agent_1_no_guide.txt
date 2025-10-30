@@ -1,0 +1,552 @@
+<TimeLimit<AcrobotEnv<Acrobot_mod-v1>>>
+index:1,init_state:[-0.06079518  0.02735216 -0.03769008  0.05581725],ep_reward:-77.0,intrinsic_reward:719.84,entropy:0.13
+index:2,init_state:[ 0.08992959  0.0601821   0.02965173 -0.04642048],ep_reward:-99.0,intrinsic_reward:652.05,entropy:1.33
+index:3,init_state:[ 0.08448674  0.0050261   0.08205503 -0.08303317],ep_reward:-90.0,intrinsic_reward:633.79,entropy:1.60
+index:4,init_state:[-0.09799214  0.05496998  0.05682091 -0.06641051],ep_reward:-78.0,intrinsic_reward:703.36,entropy:0.12
+index:5,init_state:[-0.00870624 -0.04685678  0.02709475 -0.05989856],ep_reward:-91.0,intrinsic_reward:651.03,entropy:0.95
+index:6,init_state:[ 0.01700795  0.09824521  0.08740398 -0.04681676],ep_reward:-85.0,intrinsic_reward:688.43,entropy:0.01
+index:7,init_state:[-0.04380148 -0.01702742 -0.08600949 -0.08583342],ep_reward:-70.0,intrinsic_reward:649.74,entropy:0.12
+index:8,init_state:[-0.09067329 -0.00475122  0.00333948 -0.06114691],ep_reward:-91.0,intrinsic_reward:682.29,entropy:4.54
+index:9,init_state:[ 0.08540004  0.02741941 -0.00203757 -0.01876746],ep_reward:-76.0,intrinsic_reward:651.94,entropy:0.05
+index:10,init_state:[-0.04766698  0.03164412 -0.04707136  0.02888795],ep_reward:-77.0,intrinsic_reward:706.26,entropy:2.68
+index:11,init_state:[ 0.06553622 -0.08511823 -0.00843322  0.00139878],ep_reward:-78.0,intrinsic_reward:634.15,entropy:0.01
+index:12,init_state:[-0.0180737  -0.05947565 -0.07387417  0.03527095],ep_reward:-76.0,intrinsic_reward:672.79,entropy:0.05
+index:13,init_state:[-0.02342259  0.05589971 -0.0977964  -0.00502651],ep_reward:-64.0,intrinsic_reward:689.96,entropy:0.02
+index:14,init_state:[ 0.02619589 -0.06859785  0.06613284  0.09051386],ep_reward:-62.0,intrinsic_reward:685.29,entropy:8.53
+index:15,init_state:[0.03978619 0.0977929  0.04944756 0.08357848],ep_reward:-89.0,intrinsic_reward:722.08,entropy:1.23
+index:16,init_state:[-0.0513029   0.0645249   0.00147504 -0.06389917],ep_reward:-80.0,intrinsic_reward:687.61,entropy:0.01
+index:17,init_state:[ 0.06153545  0.00123698  0.03582792 -0.07880184],ep_reward:-71.0,intrinsic_reward:636.84,entropy:0.08
+index:18,init_state:[-0.00984862  0.06703296 -0.02984198  0.02566923],ep_reward:-71.0,intrinsic_reward:703.31,entropy:0.09
+index:19,init_state:[0.01450547 0.04065361 0.01079219 0.02261619],ep_reward:-62.0,intrinsic_reward:690.96,entropy:0.06
+index:20,init_state:[-0.02463257  0.06952583  0.06022993 -0.01129113],ep_reward:-84.0,intrinsic_reward:702.97,entropy:0.05
+index:21,init_state:[ 0.00426025 -0.0627087   0.02418532  0.06589755],ep_reward:-75.0,intrinsic_reward:681.15,entropy:0.08
+index:22,init_state:[-0.03079426  0.01918487 -0.03135795  0.02212494],ep_reward:-148.0,intrinsic_reward:695.80,entropy:6.84
+index:23,init_state:[ 0.07388118  0.07437433  0.07676022 -0.02797772],ep_reward:-100.0,intrinsic_reward:668.19,entropy:1.47
+index:24,init_state:[ 0.05882585  0.05974597  0.06271695 -0.04170249],ep_reward:-84.0,intrinsic_reward:664.10,entropy:1.95
+index:25,init_state:[-0.0688383  -0.08222517  0.05735261  0.02940157],ep_reward:-62.0,intrinsic_reward:687.38,entropy:0.03
+index:26,init_state:[-0.06877886 -0.07864372  0.00085754  0.04325468],ep_reward:-70.0,intrinsic_reward:687.94,entropy:0.02
+index:27,init_state:[0.04067505 0.09399329 0.05422333 0.0605155 ],ep_reward:-84.0,intrinsic_reward:711.86,entropy:0.86
+index:28,init_state:[ 0.04077089 -0.08543653  0.00873292  0.0961618 ],ep_reward:-84.0,intrinsic_reward:671.44,entropy:0.39
+index:29,init_state:[-0.06934214 -0.01773023 -0.03550261 -0.01499069],ep_reward:-71.0,intrinsic_reward:683.66,entropy:0.01
+index:30,init_state:[ 0.0764391   0.0916558  -0.04631167  0.09809938],ep_reward:-79.0,intrinsic_reward:704.66,entropy:1.76
+index:31,init_state:[-0.06506529  0.00092265  0.01169306  0.01067437],ep_reward:-83.0,intrinsic_reward:699.46,entropy:0.03
+index:32,init_state:[ 0.06976087 -0.03300248  0.02104812  0.03700931],ep_reward:-98.0,intrinsic_reward:658.46,entropy:1.44
+index:33,init_state:[-0.09067626 -0.00992205 -0.03714819 -0.07470525],ep_reward:-85.0,intrinsic_reward:667.93,entropy:0.17
+index:34,init_state:[-0.04738245 -0.04929466 -0.02968404 -0.06794538],ep_reward:-70.0,intrinsic_reward:652.80,entropy:0.05
+index:35,init_state:[ 0.06885035 -0.09379738  0.09254    -0.00309913],ep_reward:-64.0,intrinsic_reward:634.84,entropy:0.03
+index:36,init_state:[ 0.01777652 -0.00356355  0.01155799  0.02811535],ep_reward:-73.0,intrinsic_reward:679.11,entropy:0.30
+index:37,init_state:[-0.05289489 -0.00121399 -0.01820879  0.02789917],ep_reward:-86.0,intrinsic_reward:698.53,entropy:0.72
+index:38,init_state:[-0.04444735 -0.01585394 -0.01059461  0.07334989],ep_reward:-84.0,intrinsic_reward:708.33,entropy:0.53
+index:39,init_state:[ 0.0660514   0.03704078  0.04004602 -0.02852928],ep_reward:-85.0,intrinsic_reward:657.80,entropy:0.62
+index:40,init_state:[ 0.08362091  0.03856374  0.01350915 -0.00033875],ep_reward:-87.0,intrinsic_reward:659.58,entropy:1.20
+index:41,init_state:[0.0620724  0.01515499 0.04361551 0.06773948],ep_reward:-85.0,intrinsic_reward:685.36,entropy:0.10
+index:42,init_state:[ 0.04046412  0.01488568 -0.04296548  0.00507586],ep_reward:-62.0,intrinsic_reward:665.53,entropy:0.04
+index:43,init_state:[ 0.09153461  0.09618555 -0.01113726  0.09203119],ep_reward:-123.0,intrinsic_reward:699.70,entropy:14.19
+index:44,init_state:[ 0.07242985  0.00854494 -0.04353553  0.07718283],ep_reward:-70.0,intrinsic_reward:676.81,entropy:0.01
+index:45,init_state:[-0.01253574  0.016832    0.00040503 -0.09868472],ep_reward:-103.0,intrinsic_reward:652.08,entropy:0.12
+index:46,init_state:[0.07583822 0.09850042 0.0409556  0.01847458],ep_reward:-99.0,intrinsic_reward:683.62,entropy:0.28
+index:47,init_state:[-0.05910416 -0.05488243  0.03016627  0.05244821],ep_reward:-79.0,intrinsic_reward:696.55,entropy:0.06
+index:48,init_state:[ 0.0563243  -0.07413568  0.07542428 -0.06969649],ep_reward:-82.0,intrinsic_reward:622.34,entropy:0.01
+index:49,init_state:[-0.03243156  0.00642146 -0.01287588 -0.00081427],ep_reward:-88.0,intrinsic_reward:684.40,entropy:1.27
+index:50,init_state:[ 0.05487427 -0.03088586 -0.07442227 -0.0166673 ],ep_reward:-80.0,intrinsic_reward:640.71,entropy:0.23
+index:51,init_state:[-0.03800746  0.0730349   0.04133898 -0.02741279],ep_reward:-93.0,intrinsic_reward:698.27,entropy:5.66
+index:52,init_state:[ 0.0506433  -0.06618578 -0.01201617  0.04679497],ep_reward:-80.0,intrinsic_reward:654.58,entropy:3.92
+index:53,init_state:[-0.03072363  0.00450413 -0.03492998 -0.0991279 ],ep_reward:-62.0,intrinsic_reward:650.15,entropy:0.06
+index:54,init_state:[-0.07324006  0.04618473  0.08191183  0.06478104],ep_reward:-76.0,intrinsic_reward:739.06,entropy:0.01
+index:55,init_state:[-0.072418    0.08816084 -0.07002302 -0.02828775],ep_reward:-78.0,intrinsic_reward:697.58,entropy:0.12
+index:56,init_state:[ 0.0400553   0.02811094 -0.04381161  0.05970027],ep_reward:-62.0,intrinsic_reward:685.63,entropy:0.01
+index:57,init_state:[-0.0596426  -0.07682347  0.06211025 -0.03989781],ep_reward:-71.0,intrinsic_reward:661.83,entropy:0.08
+index:58,init_state:[ 0.0744166  -0.00692304  0.07891284  0.0357422 ],ep_reward:-90.0,intrinsic_reward:666.38,entropy:2.31
+index:59,init_state:[0.08635065 0.00951576 0.01827311 0.04511562],ep_reward:-95.0,intrinsic_reward:664.76,entropy:13.03
+index:60,init_state:[-0.02197869  0.08862652 -0.067807    0.0122092 ],ep_reward:-86.0,intrinsic_reward:701.98,entropy:0.06
+index:61,init_state:[0.09233271 0.04622491 0.01553188 0.0583579 ],ep_reward:-120.0,intrinsic_reward:676.12,entropy:15.39
+index:62,init_state:[0.08996978 0.06184068 0.09880999 0.0232089 ],ep_reward:-102.0,intrinsic_reward:675.81,entropy:0.25
+index:63,init_state:[-0.07368713  0.08815233  0.07358358  0.07044257],ep_reward:-77.0,intrinsic_reward:750.89,entropy:0.08
+index:64,init_state:[ 0.06433804 -0.08942588  0.03366066  0.08524248],ep_reward:-76.0,intrinsic_reward:658.33,entropy:1.00
+index:65,init_state:[-0.07088571  0.08140132  0.05967129  0.03145308],ep_reward:-78.0,intrinsic_reward:731.82,entropy:0.16
+index:66,init_state:[ 0.03743618 -0.03298911 -0.09657419  0.09227125],ep_reward:-73.0,intrinsic_reward:677.16,entropy:0.15
+index:67,init_state:[-0.05570203  0.02535909  0.00702218  0.09974121],ep_reward:-77.0,intrinsic_reward:732.21,entropy:0.02
+index:68,init_state:[-0.08675645 -0.0896959   0.00578681  0.0248836 ],ep_reward:-70.0,intrinsic_reward:680.51,entropy:0.05
+index:69,init_state:[-0.01255554  0.03632402  0.05397552 -0.05122196],ep_reward:-80.0,intrinsic_reward:673.41,entropy:0.05
+index:70,init_state:[ 0.01425068  0.0044591  -0.07020898 -0.07615844],ep_reward:-72.0,intrinsic_reward:642.96,entropy:0.01
+index:71,init_state:[ 0.03145659  0.04934105  0.06976311 -0.01499846],ep_reward:-71.0,intrinsic_reward:675.97,entropy:0.19
+index:72,init_state:[-0.05358174  0.0086266   0.00850509  0.02233591],ep_reward:-77.0,intrinsic_reward:698.74,entropy:0.05
+index:73,init_state:[-0.00269646  0.0552936   0.09060282 -0.0653063 ],ep_reward:-85.0,intrinsic_reward:673.59,entropy:0.17
+index:74,init_state:[ 0.07655102 -0.019278   -0.01475756 -0.00500176],ep_reward:-88.0,intrinsic_reward:641.54,entropy:8.57
+index:75,init_state:[-0.09175719 -0.03896464  0.06904654 -0.03489221],ep_reward:-104.0,intrinsic_reward:682.21,entropy:7.38
+index:76,init_state:[0.06413952 0.00538288 0.03010784 0.00259524],ep_reward:-70.0,intrinsic_reward:656.90,entropy:0.03
+index:77,init_state:[-0.01382782  0.05216699 -0.08471911  0.08494341],ep_reward:-62.0,intrinsic_reward:713.58,entropy:0.01
+index:78,init_state:[-0.00236254  0.03951989  0.09613386 -0.03353558],ep_reward:-90.0,intrinsic_reward:680.07,entropy:8.24
+index:79,init_state:[ 0.01455753 -0.05941539 -0.05136482  0.08215858],ep_reward:-78.0,intrinsic_reward:674.58,entropy:0.18
+index:80,init_state:[-0.09171435  0.08971704 -0.03643141 -0.0977408 ],ep_reward:-78.0,intrinsic_reward:677.65,entropy:0.07
+index:81,init_state:[0.03450765 0.07723949 0.00697096 0.0583895 ],ep_reward:-69.0,intrinsic_reward:700.81,entropy:0.16
+index:82,init_state:[-0.06158572 -0.07435953  0.02337199 -0.04859428],ep_reward:-70.0,intrinsic_reward:655.37,entropy:0.04
+index:83,init_state:[-0.09710057 -0.06841065 -0.04927572  0.05708461],ep_reward:-70.0,intrinsic_reward:695.39,entropy:0.02
+index:84,init_state:[-0.08164281  0.07836556  0.07928982 -0.04067441],ep_reward:-85.0,intrinsic_reward:709.31,entropy:0.13
+index:85,init_state:[ 0.07719928  0.03064709  0.01781164 -0.03969643],ep_reward:-85.0,intrinsic_reward:644.47,entropy:0.56
+index:86,init_state:[ 0.0928802   0.07847077  0.08906645 -0.05053274],ep_reward:-99.0,intrinsic_reward:652.08,entropy:1.70
+index:87,init_state:[ 0.00409801 -0.02826913 -0.08233242  0.09367199],ep_reward:-84.0,intrinsic_reward:688.33,entropy:4.23
+index:88,init_state:[ 0.04869866  0.0469267  -0.04004507 -0.03492521],ep_reward:-71.0,intrinsic_reward:655.07,entropy:4.18
+index:89,init_state:[ 0.03970563 -0.09745228 -0.09437007 -0.09267199],ep_reward:-86.0,intrinsic_reward:604.13,entropy:0.05
+index:90,init_state:[ 0.02502188  0.08501361 -0.03842576  0.01789596],ep_reward:-71.0,intrinsic_reward:688.01,entropy:0.01
+index:91,init_state:[-0.02230299 -0.00401956  0.01528939 -0.00156591],ep_reward:-115.0,intrinsic_reward:677.34,entropy:0.56
+index:92,init_state:[-0.08170191 -0.05736161  0.0752383  -0.08279179],ep_reward:-156.0,intrinsic_reward:658.52,entropy:9.37
+index:93,init_state:[-0.0562494   0.05993288 -0.09929782 -0.09828043],ep_reward:-71.0,intrinsic_reward:656.20,entropy:0.05
+index:94,init_state:[-0.07102449  0.03756267  0.01089371  0.08434863],ep_reward:-77.0,intrinsic_reward:732.73,entropy:0.06
+index:95,init_state:[-0.00436436  0.09114673 -0.08322333  0.03889803],ep_reward:-61.0,intrinsic_reward:702.83,entropy:2.87
+index:96,init_state:[ 0.00569239 -0.07294514  0.09187724 -0.06665254],ep_reward:-89.0,intrinsic_reward:636.34,entropy:3.92
+index:97,init_state:[0.06893654 0.02192961 0.03121786 0.07890837],ep_reward:-87.0,intrinsic_reward:683.31,entropy:1.35
+index:98,init_state:[ 0.08385094  0.05877161  0.00807039 -0.04757144],ep_reward:-88.0,intrinsic_reward:644.90,entropy:0.41
+index:99,init_state:[-0.05860069  0.03598127 -0.01558701  0.06539204],ep_reward:-77.0,intrinsic_reward:718.85,entropy:0.09
+index:100,init_state:[ 0.00388261 -0.09965824  0.00645481  0.08428735],ep_reward:-144.0,intrinsic_reward:668.88,entropy:16.74
+index:101,init_state:[ 0.06042712 -0.06043347  0.09052641  0.03517715],ep_reward:-70.0,intrinsic_reward:653.90,entropy:0.01
+index:102,init_state:[ 2.2805007e-05 -9.8941624e-02 -8.5402504e-02  4.6102321e-03],ep_reward:-77.0,intrinsic_reward:639.94,entropy:0.00
+index:103,init_state:[-0.09126511  0.01256847 -0.04364742 -0.08499872],ep_reward:-70.0,intrinsic_reward:663.29,entropy:0.12
+index:104,init_state:[ 0.09266537  0.06068796 -0.09224347  0.0135239 ],ep_reward:-75.0,intrinsic_reward:656.18,entropy:0.29
+index:105,init_state:[-0.02455326  0.04633709  0.00791302 -0.06795436],ep_reward:-78.0,intrinsic_reward:667.97,entropy:6.87
+index:106,init_state:[-0.03485335 -0.08343904 -0.03925827  0.01019765],ep_reward:-71.0,intrinsic_reward:657.55,entropy:0.02
+index:107,init_state:[-0.03736404  0.02029591  0.01621638  0.06588323],ep_reward:-84.0,intrinsic_reward:710.48,entropy:0.08
+index:108,init_state:[ 0.06353731  0.09909634 -0.00781693  0.03207149],ep_reward:-84.0,intrinsic_reward:684.17,entropy:0.08
+index:109,init_state:[-0.09997088  0.08088132  0.02126537  0.01327797],ep_reward:-86.0,intrinsic_reward:726.50,entropy:0.64
+index:110,init_state:[-0.06215237 -0.01852737 -0.01252662  0.01854393],ep_reward:-82.0,intrinsic_reward:688.03,entropy:0.05
+index:111,init_state:[ 0.0245777  -0.03152112 -0.00195506  0.06516457],ep_reward:-88.0,intrinsic_reward:674.80,entropy:1.06
+index:112,init_state:[-0.02299538 -0.0152457  -0.04520904  0.08638009],ep_reward:-79.0,intrinsic_reward:698.19,entropy:1.60
+index:113,init_state:[ 0.09158286  0.08239736 -0.07369955 -0.02618108],ep_reward:-84.0,intrinsic_reward:649.28,entropy:0.12
+index:114,init_state:[ 0.00027488 -0.03707499  0.02010723 -0.0191034 ],ep_reward:-82.0,intrinsic_reward:655.04,entropy:0.67
+index:115,init_state:[ 0.00824882  0.06843277 -0.05596751 -0.09959827],ep_reward:-63.0,intrinsic_reward:648.24,entropy:0.08
+index:116,init_state:[ 0.05764712  0.01339057 -0.05596819  0.04887641],ep_reward:-63.0,intrinsic_reward:667.48,entropy:0.03
+index:117,init_state:[-0.07890936  0.09136783  0.06257849 -0.01856182],ep_reward:-98.0,intrinsic_reward:715.16,entropy:7.87
+index:118,init_state:[-0.05257732 -0.0555615   0.02462859 -0.04273887],ep_reward:-71.0,intrinsic_reward:657.53,entropy:0.10
+index:119,init_state:[ 0.07655085 -0.06351972 -0.04186779  0.00185087],ep_reward:-80.0,intrinsic_reward:627.49,entropy:0.25
+index:120,init_state:[-0.06193292  0.00658415  0.05531386 -0.01843119],ep_reward:-77.0,intrinsic_reward:687.34,entropy:0.02
+index:121,init_state:[ 0.01481208 -0.05787063 -0.01826533 -0.09384326],ep_reward:-81.0,intrinsic_reward:621.06,entropy:0.20
+index:122,init_state:[ 0.08272947  0.08096095  0.00876787 -0.04260338],ep_reward:-87.0,intrinsic_reward:649.99,entropy:0.13
+index:123,init_state:[-0.06239217  0.06265263  0.01361652  0.00370375],ep_reward:-85.0,intrinsic_reward:705.71,entropy:0.03
+index:124,init_state:[-0.06299294  0.02515818 -0.02548315 -0.09716   ],ep_reward:-71.0,intrinsic_reward:657.41,entropy:0.06
+index:125,init_state:[-0.06919001 -0.04692902  0.06030505 -0.02803037],ep_reward:-83.0,intrinsic_reward:671.60,entropy:0.21
+index:126,init_state:[0.06360839 0.03521987 0.09164312 0.07963409],ep_reward:-90.0,intrinsic_reward:692.45,entropy:0.31
+index:127,init_state:[-0.05656254 -0.0860256   0.03570354  0.053051  ],ep_reward:-71.0,intrinsic_reward:680.92,entropy:0.00
+index:128,init_state:[-0.08399243  0.0640268   0.05920237 -0.04414294],ep_reward:-86.0,intrinsic_reward:699.84,entropy:0.06
+index:129,init_state:[-0.03738509 -0.04501218 -0.0110776   0.06475646],ep_reward:-62.0,intrinsic_reward:687.61,entropy:0.06
+index:130,init_state:[ 0.02105618  0.05042063 -0.05487925 -0.06366278],ep_reward:-81.0,intrinsic_reward:651.75,entropy:0.18
+index:131,init_state:[-0.02765051  0.00170173 -0.09415732 -0.02362796],ep_reward:-71.0,intrinsic_reward:663.92,entropy:0.05
+index:132,init_state:[-0.02414949  0.04885245 -0.01260265 -0.03199627],ep_reward:-99.0,intrinsic_reward:676.45,entropy:3.41
+index:133,init_state:[-0.09491984  0.00248051 -0.01933626  0.02971299],ep_reward:-82.0,intrinsic_reward:704.55,entropy:0.04
+index:134,init_state:[-0.00636027  0.00542419  0.06383327 -0.03302943],ep_reward:-70.0,intrinsic_reward:665.70,entropy:0.18
+index:135,init_state:[-0.0236845   0.05548434  0.09004755 -0.08170851],ep_reward:-85.0,intrinsic_reward:670.25,entropy:0.03
+index:136,init_state:[-0.07586871 -0.0468105  -0.09055169  0.02148471],ep_reward:-92.0,intrinsic_reward:678.15,entropy:0.15
+index:137,init_state:[-0.03065823 -0.08309276 -0.08204848 -0.07627595],ep_reward:-70.0,intrinsic_reward:627.11,entropy:0.00
+index:138,init_state:[-0.04056343  0.08462944 -0.09871382 -0.04712817],ep_reward:-64.0,intrinsic_reward:673.55,entropy:0.01
+index:139,init_state:[-0.0401716   0.03329181  0.0588083   0.08553501],ep_reward:-83.0,intrinsic_reward:723.79,entropy:0.09
+index:140,init_state:[-0.06027296 -0.03660572 -0.03270193  0.01318418],ep_reward:-71.0,intrinsic_reward:677.14,entropy:0.01
+index:141,init_state:[-0.06304944  0.04675036  0.03205517 -0.0286739 ],ep_reward:-78.0,intrinsic_reward:691.08,entropy:0.07
+index:142,init_state:[-0.02482178 -0.02864501  0.0231635   0.05146904],ep_reward:-98.0,intrinsic_reward:685.98,entropy:2.22
+index:143,init_state:[ 0.03558803  0.0557346  -0.04266513  0.04069312],ep_reward:-71.0,intrinsic_reward:681.26,entropy:0.04
+index:144,init_state:[ 0.06504729 -0.04192832 -0.06671032  0.0137386 ],ep_reward:-73.0,intrinsic_reward:637.33,entropy:0.05
+index:145,init_state:[-0.07919814 -0.08645058 -0.02059542 -0.099738  ],ep_reward:-85.0,intrinsic_reward:633.37,entropy:0.04
+index:146,init_state:[0.09008872 0.03988753 0.06535181 0.01169795],ep_reward:-121.0,intrinsic_reward:657.66,entropy:3.93
+index:147,init_state:[ 0.08312795 -0.09620053  0.08747378  0.04282993],ep_reward:-69.0,intrinsic_reward:635.40,entropy:0.05
+index:148,init_state:[ 0.03532011 -0.0378432   0.06425202 -0.08179731],ep_reward:-70.0,intrinsic_reward:626.73,entropy:0.02
+index:149,init_state:[-8.5511416e-02 -6.6006392e-02 -1.3733676e-03  9.7920611e-06],ep_reward:-70.0,intrinsic_reward:672.81,entropy:0.07
+index:150,init_state:[-0.02508352  0.01521152  0.06807949 -0.09970568],ep_reward:-75.0,intrinsic_reward:652.20,entropy:0.06
+index:151,init_state:[ 0.05661647 -0.04618677 -0.03612325  0.03742554],ep_reward:-82.0,intrinsic_reward:646.84,entropy:0.14
+index:152,init_state:[ 0.05081819  0.06975675 -0.05060598  0.09272155],ep_reward:-69.0,intrinsic_reward:696.42,entropy:0.02
+index:153,init_state:[-0.02661139  0.06454354  0.09897158 -0.02941101],ep_reward:-77.0,intrinsic_reward:689.94,entropy:0.01
+index:154,init_state:[-0.06756975 -0.01766196  0.07146391  0.08724486],ep_reward:-83.0,intrinsic_reward:718.68,entropy:0.04
+index:155,init_state:[0.02014634 0.02929951 0.09261698 0.01174907],ep_reward:-70.0,intrinsic_reward:679.51,entropy:8.11
+index:156,init_state:[ 0.09971066 -0.02527093  0.04359077 -0.05789407],ep_reward:-76.0,intrinsic_reward:615.33,entropy:0.28
+index:157,init_state:[ 0.09002443 -0.08094398 -0.03587115 -0.03256492],ep_reward:-73.0,intrinsic_reward:606.87,entropy:0.27
+index:158,init_state:[-0.07193313 -0.05976155 -0.02170943 -0.06275821],ep_reward:-70.0,intrinsic_reward:649.51,entropy:0.05
+index:159,init_state:[ 0.07674732 -0.08886222 -0.06758148  0.0190574 ],ep_reward:-68.0,intrinsic_reward:621.76,entropy:0.02
+index:160,init_state:[0.04817382 0.05813589 0.09347718 0.02342332],ep_reward:-88.0,intrinsic_reward:681.25,entropy:0.00
+index:161,init_state:[-0.02337067 -0.0698067   0.09302527  0.02053166],ep_reward:-90.0,intrinsic_reward:668.32,entropy:5.75
+index:162,init_state:[ 0.0542452   0.03141889  0.01755476 -0.04646982],ep_reward:-70.0,intrinsic_reward:644.12,entropy:0.06
+index:163,init_state:[0.02037744 0.05711512 0.04169619 0.04073561],ep_reward:-70.0,intrinsic_reward:690.98,entropy:0.03
+index:164,init_state:[-0.06471739  0.01348821 -0.07627203  0.08472221],ep_reward:-83.0,intrinsic_reward:712.20,entropy:0.11
+index:165,init_state:[ 0.02602938  0.00742091 -0.02254093 -0.00043233],ep_reward:-73.0,intrinsic_reward:658.39,entropy:0.43
+index:166,init_state:[ 0.01539605 -0.08077484  0.09888657 -0.02847801],ep_reward:-74.0,intrinsic_reward:638.29,entropy:0.38
+index:167,init_state:[-0.00622345  0.03816167  0.0587247   0.08776296],ep_reward:-63.0,intrinsic_reward:712.87,entropy:0.01
+index:168,init_state:[ 0.02220845  0.09868017 -0.07249864 -0.05245472],ep_reward:-106.0,intrinsic_reward:661.98,entropy:2.82
+index:169,init_state:[ 0.05364194 -0.00767752  0.01104425 -0.01178741],ep_reward:-63.0,intrinsic_reward:644.34,entropy:0.04
+index:170,init_state:[ 0.05106145  0.03820975  0.06285528 -0.08219994],ep_reward:-71.0,intrinsic_reward:638.51,entropy:0.04
+index:171,init_state:[ 0.02032638 -0.08874306  0.09302443  0.09870646],ep_reward:-89.0,intrinsic_reward:674.72,entropy:1.77
+index:172,init_state:[-0.01471758  0.01942594 -0.05872164 -0.08575336],ep_reward:-63.0,intrinsic_reward:643.56,entropy:0.03
+index:173,init_state:[ 0.02126489  0.08538508  0.03617342 -0.03281686],ep_reward:-84.0,intrinsic_reward:671.52,entropy:0.03
+index:174,init_state:[-0.02054044  0.08195543  0.00782406 -0.06449207],ep_reward:-79.0,intrinsic_reward:671.16,entropy:8.92
+index:175,init_state:[-0.04598057 -0.09326109  0.05063878 -0.06770382],ep_reward:-71.0,intrinsic_reward:635.59,entropy:0.03
+index:176,init_state:[ 0.0573821   0.04435937 -0.09570073  0.00182355],ep_reward:-63.0,intrinsic_reward:654.40,entropy:0.54
+index:177,init_state:[-0.09290043 -0.04510098 -0.01025872 -0.09983522],ep_reward:-76.0,intrinsic_reward:644.35,entropy:0.15
+index:178,init_state:[0.0755021  0.05597628 0.09200957 0.04736657],ep_reward:-110.0,intrinsic_reward:678.23,entropy:12.29
+index:179,init_state:[-0.06622683 -0.07199782  0.09498934  0.04715258],ep_reward:-80.0,intrinsic_reward:688.14,entropy:3.08
+index:180,init_state:[ 0.02373478  0.08142111 -0.09283528  0.05754329],ep_reward:-70.0,intrinsic_reward:691.26,entropy:0.02
+index:181,init_state:[-0.01356367 -0.0592204  -0.0131428  -0.01425742],ep_reward:-62.0,intrinsic_reward:647.12,entropy:0.07
+index:182,init_state:[-0.05867302  0.07659755  0.06135209 -0.04178001],ep_reward:-105.0,intrinsic_reward:692.32,entropy:13.95
+index:183,init_state:[-0.03012828 -0.09588597  0.07184867 -0.09891455],ep_reward:-70.0,intrinsic_reward:622.72,entropy:0.06
+index:184,init_state:[ 0.05973289 -0.01790432 -0.02451942  0.04024144],ep_reward:-71.0,intrinsic_reward:652.47,entropy:0.18
+index:185,init_state:[ 0.08017978 -0.02208947 -0.04830217 -0.00782371],ep_reward:-82.0,intrinsic_reward:629.25,entropy:0.04
+index:186,init_state:[-0.03569024  0.08854323 -0.02237078  0.0551671 ],ep_reward:-91.0,intrinsic_reward:714.32,entropy:11.52
+index:187,init_state:[ 0.01912116  0.09778115 -0.09051187  0.00489225],ep_reward:-69.0,intrinsic_reward:678.43,entropy:1.46
+index:188,init_state:[ 0.04888649 -0.03777075 -0.07015672  0.08922808],ep_reward:-84.0,intrinsic_reward:663.39,entropy:0.42
+index:189,init_state:[-0.0132309  -0.01651682  0.02121699  0.04745241],ep_reward:-83.0,intrinsic_reward:680.65,entropy:0.49
+index:190,init_state:[ 0.08339468  0.0016427   0.04344522 -0.03905962],ep_reward:-77.0,intrinsic_reward:629.87,entropy:1.72
+index:191,init_state:[0.0057508  0.06197835 0.07183316 0.04222993],ep_reward:-70.0,intrinsic_reward:697.95,entropy:0.01
+index:192,init_state:[-0.00357591  0.04529661 -0.03095027  0.04988071],ep_reward:-94.0,intrinsic_reward:690.76,entropy:4.10
+index:193,init_state:[-0.09511282 -0.08022527 -0.06081412 -0.08168267],ep_reward:-71.0,intrinsic_reward:634.89,entropy:0.05
+index:194,init_state:[ 0.08546589 -0.06061831 -0.07569438  0.01910288],ep_reward:-79.0,intrinsic_reward:623.85,entropy:0.54
+index:195,init_state:[0.05213121 0.06875184 0.03019578 0.01172285],ep_reward:-76.0,intrinsic_reward:670.19,entropy:0.69
+index:196,init_state:[0.03477698 0.08354155 0.04454101 0.06938124],ep_reward:-75.0,intrinsic_reward:700.39,entropy:0.18
+index:197,init_state:[ 0.08464456 -0.06796392 -0.00492176  0.08946488],ep_reward:-81.0,intrinsic_reward:646.89,entropy:3.36
+index:198,init_state:[ 0.01271071 -0.03204143  0.01726795 -0.03772749],ep_reward:-74.0,intrinsic_reward:640.64,entropy:0.34
+index:199,init_state:[ 0.08075713 -0.03763687  0.05173515  0.04227847],ep_reward:-63.0,intrinsic_reward:645.32,entropy:0.06
+index:200,init_state:[-0.09165042 -0.0795685   0.00829342  0.06305286],ep_reward:-88.0,intrinsic_reward:688.09,entropy:0.25
+index:201,init_state:[-0.07177036  0.01157467  0.01047665 -0.04722854],ep_reward:-76.0,intrinsic_reward:671.92,entropy:0.04
+index:202,init_state:[-0.09635559  0.07229456  0.05221824 -0.01850567],ep_reward:-79.0,intrinsic_reward:707.68,entropy:0.09
+index:203,init_state:[ 0.04492682  0.0026193  -0.0735319   0.05428116],ep_reward:-63.0,intrinsic_reward:662.88,entropy:0.09
+index:204,init_state:[-0.01032542  0.05317757  0.09526807 -0.0190401 ],ep_reward:-84.0,intrinsic_reward:681.08,entropy:0.03
+index:205,init_state:[0.09633557 0.09596775 0.06393845 0.08277398],ep_reward:-85.0,intrinsic_reward:688.08,entropy:0.88
+index:206,init_state:[-0.01047866 -0.06154594 -0.02631884  0.02946616],ep_reward:-77.0,intrinsic_reward:656.32,entropy:0.03
+index:207,init_state:[ 0.02779804  0.08765177 -0.03261572  0.01321077],ep_reward:-71.0,intrinsic_reward:677.55,entropy:1.47
+index:208,init_state:[ 0.06994667 -0.03084628 -0.06189566 -0.02627291],ep_reward:-80.0,intrinsic_reward:622.64,entropy:3.71
+index:209,init_state:[-0.02889335 -0.01940017  0.00984288 -0.0397765 ],ep_reward:-80.0,intrinsic_reward:653.68,entropy:3.50
+index:210,init_state:[-0.07290532  0.0874684   0.06674572  0.00470767],ep_reward:-78.0,intrinsic_reward:713.59,entropy:0.23
+index:211,init_state:[ 0.04131177  0.07527821  0.05044131 -0.05757466],ep_reward:-102.0,intrinsic_reward:653.27,entropy:1.10
+index:212,init_state:[-0.05340442  0.04184201 -0.0143291   0.0337789 ],ep_reward:-78.0,intrinsic_reward:698.80,entropy:0.69
+index:213,init_state:[ 0.01934298  0.07030436 -0.05537683  0.01157187],ep_reward:-62.0,intrinsic_reward:673.85,entropy:0.05
+index:214,init_state:[-0.05346222 -0.0252068   0.04528743 -0.01010438],ep_reward:-80.0,intrinsic_reward:670.84,entropy:1.24
+index:215,init_state:[ 0.01486309  0.00093565  0.04414702 -0.02988642],ep_reward:-70.0,intrinsic_reward:651.39,entropy:0.05
+index:216,init_state:[ 0.06350118  0.08780245 -0.06674089 -0.04929382],ep_reward:-68.0,intrinsic_reward:644.68,entropy:0.29
+index:217,init_state:[-0.00363065  0.00092473 -0.02769935  0.02603035],ep_reward:-83.0,intrinsic_reward:669.59,entropy:1.29
+index:218,init_state:[ 0.0676588   0.01155075 -0.04569662 -0.01229941],ep_reward:-71.0,intrinsic_reward:637.77,entropy:4.72
+index:219,init_state:[-0.09812561 -0.03143228 -0.04877389 -0.04656912],ep_reward:-76.0,intrinsic_reward:659.50,entropy:0.14
+index:220,init_state:[-0.00765213  0.01614646 -0.02695133 -0.07728309],ep_reward:-93.0,intrinsic_reward:642.41,entropy:0.20
+index:221,init_state:[ 0.04392984 -0.09223442  0.01717985  0.01071178],ep_reward:-73.0,intrinsic_reward:627.62,entropy:0.54
+index:222,init_state:[-0.00141656  0.06856384 -0.05031729  0.01510052],ep_reward:-76.0,intrinsic_reward:680.43,entropy:0.24
+index:223,init_state:[ 0.0422646  -0.00940672  0.08042336  0.09947414],ep_reward:-76.0,intrinsic_reward:685.71,entropy:1.38
+index:224,init_state:[-0.06390294  0.02240966  0.0077397  -0.07283132],ep_reward:-77.0,intrinsic_reward:662.55,entropy:0.09
+index:225,init_state:[-0.03368784  0.09298055 -0.01760775  0.04279692],ep_reward:-90.0,intrinsic_reward:707.55,entropy:2.29
+index:226,init_state:[-0.03568345 -0.02977242 -0.05135984 -0.08700134],ep_reward:-71.0,intrinsic_reward:633.45,entropy:0.03
+index:227,init_state:[-0.0177336   0.00542679  0.05502772  0.08561294],ep_reward:-73.0,intrinsic_reward:701.58,entropy:3.64
+index:228,init_state:[-0.05130633 -0.05421919  0.05634302  0.08175901],ep_reward:-83.0,intrinsic_reward:693.14,entropy:0.03
+index:229,init_state:[ 0.01767764  0.09637702 -0.00198937 -0.06676217],ep_reward:-82.0,intrinsic_reward:657.32,entropy:0.77
+index:230,init_state:[-0.09137078 -0.09344416 -0.00355276 -0.05955647],ep_reward:-70.0,intrinsic_reward:641.65,entropy:0.07
+index:231,init_state:[ 0.07994736 -0.05827321 -0.022363    0.06413896],ep_reward:-82.0,intrinsic_reward:639.31,entropy:0.37
+index:232,init_state:[-0.09721217 -0.05127478 -0.00365932  0.09129924],ep_reward:-68.0,intrinsic_reward:704.73,entropy:0.05
+index:233,init_state:[-0.00811258  0.0509792  -0.00686573 -0.09392799],ep_reward:-70.0,intrinsic_reward:645.93,entropy:0.36
+index:234,init_state:[0.09184848 0.00454429 0.0798184  0.03179092],ep_reward:-118.0,intrinsic_reward:649.16,entropy:5.47
+index:235,init_state:[ 0.02512267 -0.02389253 -0.03348685  0.0120757 ],ep_reward:-81.0,intrinsic_reward:648.17,entropy:1.20
+index:236,init_state:[ 0.03911557  0.05659107  0.02743549 -0.00923154],ep_reward:-70.0,intrinsic_reward:661.19,entropy:0.01
+index:237,init_state:[-0.04024478 -0.09730612 -0.08056085  0.02862151],ep_reward:-70.0,intrinsic_reward:648.74,entropy:0.01
+index:238,init_state:[ 0.01864664 -0.00684921 -0.05282816  0.06354655],ep_reward:-93.0,intrinsic_reward:669.74,entropy:0.81
+index:239,init_state:[-0.03360754  0.07443985  0.00089851  0.0541953 ],ep_reward:-103.0,intrinsic_reward:707.34,entropy:14.10
+index:240,init_state:[-0.04551289  0.01695928 -0.0067277  -0.01597209],ep_reward:-74.0,intrinsic_reward:671.67,entropy:8.87
+index:241,init_state:[ 0.04093715  0.03710982 -0.03571683  0.03741172],ep_reward:-63.0,intrinsic_reward:666.56,entropy:0.02
+index:242,init_state:[ 0.08103986  0.08578081 -0.00148438 -0.0146338 ],ep_reward:-143.0,intrinsic_reward:650.42,entropy:5.12
+index:243,init_state:[-0.02304562  0.07632207  0.03687198  0.09264683],ep_reward:-71.0,intrinsic_reward:721.49,entropy:0.04
+index:244,init_state:[-0.02886984  0.06945197  0.00600697  0.09554396],ep_reward:-62.0,intrinsic_reward:719.70,entropy:0.04
+index:245,init_state:[-0.07142097 -0.06211727  0.02835065 -0.02266841],ep_reward:-70.0,intrinsic_reward:657.62,entropy:0.05
+index:246,init_state:[-0.02511412  0.07143219 -0.00828231  0.03263954],ep_reward:-79.0,intrinsic_reward:695.05,entropy:0.10
+index:247,init_state:[-0.02624257 -0.03283474 -0.05796623 -0.07998447],ep_reward:-71.0,intrinsic_reward:631.17,entropy:0.04
+index:248,init_state:[-0.01901677  0.01234295  0.0406599  -0.08922469],ep_reward:-75.0,intrinsic_reward:643.08,entropy:0.80
+index:249,init_state:[-0.00905621 -0.03028455 -0.0463573   0.01360351],ep_reward:-80.0,intrinsic_reward:655.13,entropy:0.72
+index:250,init_state:[-0.03103283  0.03296536  0.01885887  0.00648685],ep_reward:-85.0,intrinsic_reward:680.07,entropy:0.01
+index:251,init_state:[0.00983153 0.07654304 0.0242792  0.09612484],ep_reward:-70.0,intrinsic_reward:710.25,entropy:0.03
+index:252,init_state:[-0.02250605 -0.03748767 -0.04755153 -0.09443472],ep_reward:-71.0,intrinsic_reward:625.04,entropy:0.02
+index:253,init_state:[-0.09167236  0.03288182  0.05148842 -0.0454116 ],ep_reward:-77.0,intrinsic_reward:682.80,entropy:0.08
+index:254,init_state:[-0.005186    0.0918     -0.01576664 -0.07335173],ep_reward:-76.0,intrinsic_reward:658.20,entropy:0.56
+index:255,init_state:[-0.05371469 -0.02616521  0.03968006  0.0923779 ],ep_reward:-73.0,intrinsic_reward:702.14,entropy:1.69
+index:256,init_state:[-0.08041313  0.00673967  0.06664307 -0.08638133],ep_reward:-76.0,intrinsic_reward:660.99,entropy:0.02
+index:257,init_state:[0.04860879 0.04406626 0.02077316 0.05759583],ep_reward:-69.0,intrinsic_reward:675.11,entropy:0.22
+index:258,init_state:[ 0.06877103 -0.03863588 -0.02560912 -0.01798538],ep_reward:-84.0,intrinsic_reward:620.95,entropy:0.92
+index:259,init_state:[-0.09867807 -0.08009604 -0.01695693 -0.03952376],ep_reward:-70.0,intrinsic_reward:650.07,entropy:12.43
+index:260,init_state:[-0.03495748  0.00248369 -0.03865172 -0.02606398],ep_reward:-62.0,intrinsic_reward:658.24,entropy:0.12
+index:261,init_state:[0.08142554 0.07926864 0.08009672 0.05298094],ep_reward:-125.0,intrinsic_reward:675.79,entropy:14.43
+index:262,init_state:[-0.04795067  0.03896203 -0.08274461  0.04610788],ep_reward:-64.0,intrinsic_reward:692.18,entropy:0.04
+index:263,init_state:[-0.00690164 -0.01708489  0.05263108 -0.05694974],ep_reward:-75.0,intrinsic_reward:641.63,entropy:0.45
+index:264,init_state:[ 0.00452013  0.03849987  0.02156277 -0.0782681 ],ep_reward:-80.0,intrinsic_reward:643.23,entropy:0.11
+index:265,init_state:[ 0.03025647 -0.0732804   0.00128245 -0.0105229 ],ep_reward:-73.0,intrinsic_reward:626.09,entropy:0.08
+index:266,init_state:[ 0.09941392  0.05901382 -0.01829015 -0.03273971],ep_reward:-99.0,intrinsic_reward:630.41,entropy:0.41
+index:267,init_state:[0.0458778  0.08440235 0.05752814 0.01180251],ep_reward:-109.0,intrinsic_reward:672.19,entropy:10.12
+index:268,init_state:[-0.04883538  0.00631806  0.02253057 -0.02435712],ep_reward:-77.0,intrinsic_reward:666.93,entropy:0.03
+index:269,init_state:[-0.07726773  0.06399311 -0.09320609 -0.00149095],ep_reward:-76.0,intrinsic_reward:684.41,entropy:0.27
+index:270,init_state:[ 0.04016677  0.02888083 -0.01318186 -0.06321523],ep_reward:-76.0,intrinsic_reward:632.46,entropy:0.14
+index:271,init_state:[-0.01035908  0.04254236  0.06906269 -0.09431823],ep_reward:-77.0,intrinsic_reward:646.67,entropy:0.06
+index:272,init_state:[0.05041894 0.09982283 0.04335579 0.01887165],ep_reward:-85.0,intrinsic_reward:674.93,entropy:1.01
+index:273,init_state:[ 0.01577504  0.0758939  -0.02511613  0.06232427],ep_reward:-71.0,intrinsic_reward:690.14,entropy:0.03
+index:274,init_state:[ 0.01823193  0.08814747  0.02770024 -0.00500659],ep_reward:-73.0,intrinsic_reward:673.20,entropy:0.13
+index:275,init_state:[-0.06048957 -0.08116936 -0.05764026 -0.00277296],ep_reward:-70.0,intrinsic_reward:647.24,entropy:0.03
+index:276,init_state:[ 0.0764598  -0.0845399  -0.05857808 -0.06328598],ep_reward:-84.0,intrinsic_reward:592.15,entropy:0.29
+index:277,init_state:[-0.03369167 -0.08373845 -0.04958384 -0.06057188],ep_reward:-70.0,intrinsic_reward:623.01,entropy:0.04
+index:278,init_state:[ 0.08629092  0.04886432 -0.03750122 -0.01850198],ep_reward:-76.0,intrinsic_reward:634.56,entropy:0.70
+index:279,init_state:[-0.05133529 -0.03277159  0.05073632  0.08348151],ep_reward:-84.0,intrinsic_reward:695.18,entropy:0.17
+index:280,init_state:[ 0.02384324 -0.08149026 -0.0737929  -0.05770084],ep_reward:-83.0,intrinsic_reward:608.02,entropy:0.14
+index:281,init_state:[-0.00827888  0.02291436 -0.00879074 -0.02112627],ep_reward:-75.0,intrinsic_reward:657.19,entropy:0.20
+index:282,init_state:[ 0.08541679 -0.04848398  0.08425705 -0.05765612],ep_reward:-71.0,intrinsic_reward:607.11,entropy:0.20
+index:283,init_state:[ 0.02612687 -0.06314711 -0.08839596  0.00252178],ep_reward:-78.0,intrinsic_reward:628.21,entropy:0.13
+index:284,init_state:[ 0.03776176 -0.09395874 -0.02659801 -0.07641596],ep_reward:-72.0,intrinsic_reward:597.42,entropy:0.14
+index:285,init_state:[-0.04986336 -0.06756862  0.05659381  0.05629919],ep_reward:-88.0,intrinsic_reward:674.91,entropy:1.15
+index:286,init_state:[ 0.08947827  0.05885479 -0.03754759  0.00453061],ep_reward:-88.0,intrinsic_reward:642.17,entropy:1.46
+index:287,init_state:[-0.07489616 -0.06105165 -0.07580183 -0.08203683],ep_reward:-85.0,intrinsic_reward:626.81,entropy:0.03
+index:288,init_state:[ 0.010817   -0.00477623  0.05893733 -0.01319664],ep_reward:-70.0,intrinsic_reward:651.55,entropy:0.12
+index:289,init_state:[ 0.00580956  0.07943946  0.02327203 -0.07597996],ep_reward:-88.0,intrinsic_reward:650.95,entropy:0.30
+index:290,init_state:[ 0.03212146 -0.07795307 -0.07553329  0.02190002],ep_reward:-72.0,intrinsic_reward:628.01,entropy:3.48
+index:291,init_state:[ 0.01146399 -0.01575586  0.01651661  0.03339338],ep_reward:-88.0,intrinsic_reward:659.82,entropy:0.21
+index:292,init_state:[ 0.09627798 -0.00343551  0.0650783   0.07850695],ep_reward:-137.0,intrinsic_reward:654.70,entropy:3.41
+index:293,init_state:[ 0.01002767 -0.08991405 -0.01585361 -0.06465627],ep_reward:-62.0,intrinsic_reward:608.87,entropy:0.09
+index:294,init_state:[0.08820573 0.01523271 0.00649094 0.04340236],ep_reward:-102.0,intrinsic_reward:646.01,entropy:8.98
+index:295,init_state:[-0.00400122  0.00458823  0.03014489 -0.04510877],ep_reward:-136.0,intrinsic_reward:645.43,entropy:2.61
+index:296,init_state:[ 0.03819397 -0.05958892 -0.07481673  0.08144137],ep_reward:-73.0,intrinsic_reward:648.99,entropy:0.19
+index:297,init_state:[ 0.01688411  0.08511826  0.00612844 -0.03128971],ep_reward:-84.0,intrinsic_reward:660.84,entropy:0.73
+index:298,init_state:[ 0.08615327  0.05254868 -0.01109858  0.04874583],ep_reward:-99.0,intrinsic_reward:656.08,entropy:14.03
+index:299,init_state:[ 0.06146783 -0.04434891  0.04042822 -0.01941632],ep_reward:-71.0,intrinsic_reward:621.72,entropy:0.36
+index:300,init_state:[ 0.09493726 -0.06964998 -0.08835288  0.0230217 ],ep_reward:-74.0,intrinsic_reward:611.09,entropy:0.16
+index:301,init_state:[ 0.03357031 -0.02207051  0.08476812  0.07598153],ep_reward:-70.0,intrinsic_reward:670.45,entropy:0.00
+index:302,init_state:[ 0.04189153  0.05585223 -0.03896661 -0.05240268],ep_reward:-101.0,intrinsic_reward:637.30,entropy:17.09
+index:303,init_state:[ 0.06637681 -0.05737738 -0.09374683 -0.05638444],ep_reward:-82.0,intrinsic_reward:600.54,entropy:0.03
+index:304,init_state:[ 0.0443248   0.05269302  0.09233093 -0.02304406],ep_reward:-75.0,intrinsic_reward:653.68,entropy:0.43
+index:305,init_state:[ 0.01767398  0.03221721 -0.06617656  0.08716141],ep_reward:-73.0,intrinsic_reward:681.65,entropy:0.08
+index:306,init_state:[ 0.0975459  -0.08482002  0.00399015 -0.04603454],ep_reward:-73.0,intrinsic_reward:590.38,entropy:0.11
+index:307,init_state:[-0.09549242  0.07668043 -0.08029392  0.0119964 ],ep_reward:-77.0,intrinsic_reward:694.32,entropy:0.05
+index:308,init_state:[ 0.06874379  0.04312779 -0.04445071  0.08222619],ep_reward:-92.0,intrinsic_reward:667.46,entropy:2.33
+index:309,init_state:[-0.07996473  0.08048932  0.05741203  0.05161974],ep_reward:-77.0,intrinsic_reward:721.09,entropy:0.12
+index:310,init_state:[-0.02818014  0.06995579 -0.06464653  0.05882591],ep_reward:-87.0,intrinsic_reward:695.07,entropy:0.44
+index:311,init_state:[ 0.00522022 -0.02481613 -0.0788192   0.07827275],ep_reward:-105.0,intrinsic_reward:665.94,entropy:11.19
+index:312,init_state:[-0.05591204  0.02480301  0.05231994  0.05734   ],ep_reward:-77.0,intrinsic_reward:700.40,entropy:0.02
+index:313,init_state:[ 0.02922195 -0.04325259  0.01094043 -0.07159831],ep_reward:-74.0,intrinsic_reward:613.58,entropy:0.11
+index:314,init_state:[-0.03188339  0.05564275 -0.08501567 -0.00816748],ep_reward:-64.0,intrinsic_reward:668.13,entropy:0.00
+index:315,init_state:[-0.04265067  0.07967442 -0.02911051 -0.0303175 ],ep_reward:-105.0,intrinsic_reward:673.59,entropy:1.43
+index:316,init_state:[ 0.09147012 -0.08571804  0.08215564  0.05254085],ep_reward:-79.0,intrinsic_reward:624.79,entropy:5.88
+index:317,init_state:[ 0.02424197 -0.01975602 -0.06677111  0.0219287 ],ep_reward:-82.0,intrinsic_reward:643.92,entropy:0.26
+index:318,init_state:[-0.08578712 -0.03954097  0.06829998  0.06971475],ep_reward:-113.0,intrinsic_reward:696.58,entropy:5.99
+index:319,init_state:[-0.02772503  0.08692563 -0.09297896  0.01267933],ep_reward:-77.0,intrinsic_reward:680.18,entropy:0.68
+index:320,init_state:[-0.01947894 -0.07360382 -0.04803016 -0.06299473],ep_reward:-71.0,intrinsic_reward:617.84,entropy:0.05
+index:321,init_state:[-0.09044377  0.00038144  0.07370656 -0.00284829],ep_reward:-76.0,intrinsic_reward:684.13,entropy:0.00
+index:322,init_state:[-0.09291899 -0.07802919 -0.03974138 -0.06891007],ep_reward:-70.0,intrinsic_reward:631.94,entropy:0.02
+index:323,init_state:[-0.09735195  0.08656812 -0.04271581 -0.04045789],ep_reward:-78.0,intrinsic_reward:679.60,entropy:0.42
+index:324,init_state:[ 0.00460631 -0.00614922  0.0148989  -0.03101283],ep_reward:-75.0,intrinsic_reward:640.98,entropy:0.42
+index:325,init_state:[ 0.07537832 -0.08774347  0.07172287 -0.0462689 ],ep_reward:-79.0,intrinsic_reward:598.58,entropy:0.82
+index:326,init_state:[-0.07135819  0.08683658  0.08704084 -0.02347062],ep_reward:-78.0,intrinsic_reward:695.02,entropy:0.10
+index:327,init_state:[-0.095529   -0.01379848 -0.01428609 -0.07505839],ep_reward:-68.0,intrinsic_reward:648.25,entropy:0.10
+index:328,init_state:[ 0.02972026  0.07225639  0.03473625 -0.04109754],ep_reward:-81.0,intrinsic_reward:650.24,entropy:1.24
+index:329,init_state:[ 0.08259033 -0.01242672 -0.04480923 -0.09717023],ep_reward:-87.0,intrinsic_reward:595.46,entropy:0.03
+index:330,init_state:[-0.01074139 -0.05527902  0.01920626 -0.03588106],ep_reward:-81.0,intrinsic_reward:631.01,entropy:3.67
+index:331,init_state:[ 0.08078098  0.04373212  0.03407049 -0.08409393],ep_reward:-80.0,intrinsic_reward:615.30,entropy:9.00
+index:332,init_state:[ 0.02048202 -0.05560322 -0.08632077 -0.01298952],ep_reward:-109.0,intrinsic_reward:623.34,entropy:4.38
+index:333,init_state:[ 0.02854702  0.08402243 -0.09759375  0.03869928],ep_reward:-70.0,intrinsic_reward:670.89,entropy:0.02
+index:334,init_state:[ 0.08800444 -0.00153098  0.07206676  0.02499481],ep_reward:-101.0,intrinsic_reward:637.50,entropy:0.42
+index:335,init_state:[ 0.02844093  0.04966438 -0.01109481 -0.07470651],ep_reward:-76.0,intrinsic_reward:631.93,entropy:0.31
+index:336,init_state:[ 0.0063824  -0.07901722 -0.03517361 -0.02562982],ep_reward:-62.0,intrinsic_reward:619.07,entropy:0.06
+index:337,init_state:[-0.07677964  0.0122821  -0.05556886  0.08170697],ep_reward:-82.0,intrinsic_reward:700.56,entropy:0.01
+index:338,init_state:[0.09791046 0.00182449 0.00565655 0.0245867 ],ep_reward:-91.0,intrinsic_reward:629.78,entropy:2.40
+index:339,init_state:[ 0.0147763  -0.02376514  0.04497171  0.03465584],ep_reward:-73.0,intrinsic_reward:655.06,entropy:0.12
+index:340,init_state:[-0.03540099 -0.04299958  0.05033664 -0.07366969],ep_reward:-62.0,intrinsic_reward:631.13,entropy:0.00
+index:341,init_state:[-0.03270347  0.07345994 -0.06940657 -0.08493058],ep_reward:-72.0,intrinsic_reward:642.89,entropy:0.05
+index:342,init_state:[ 0.04161561  0.05227342 -0.01797264  0.04255883],ep_reward:-70.0,intrinsic_reward:663.91,entropy:0.02
+index:343,init_state:[-0.06025105  0.05174047 -0.04155997  0.07769769],ep_reward:-78.0,intrinsic_reward:705.15,entropy:0.02
+index:344,init_state:[-0.02214681 -0.03898989  0.06621268 -0.04324618],ep_reward:-87.0,intrinsic_reward:638.52,entropy:0.80
+index:345,init_state:[-0.06107422  0.06908888  0.01770461  0.03896838],ep_reward:-85.0,intrinsic_reward:700.65,entropy:0.00
+index:346,init_state:[ 0.06180321  0.04476328  0.09405716 -0.09523555],ep_reward:-99.0,intrinsic_reward:620.99,entropy:13.32
+index:347,init_state:[0.03497729 0.08639062 0.08946016 0.04952186],ep_reward:-90.0,intrinsic_reward:684.95,entropy:10.87
+index:348,init_state:[-0.01388937  0.04303566 -0.00915168  0.07394114],ep_reward:-62.0,intrinsic_reward:689.58,entropy:0.00
+index:349,init_state:[-0.02566167 -0.00041973  0.03213988  0.06738532],ep_reward:-76.0,intrinsic_reward:682.75,entropy:0.09
+index:350,init_state:[-0.00193615 -0.01315263 -0.03661992  0.02995666],ep_reward:-75.0,intrinsic_reward:654.53,entropy:0.91
+index:351,init_state:[-0.02621767 -0.01158108 -0.0495115   0.0271838 ],ep_reward:-63.0,intrinsic_reward:660.33,entropy:0.05
+index:352,init_state:[-0.00798807  0.0714499  -0.0370462   0.02069305],ep_reward:-97.0,intrinsic_reward:674.25,entropy:4.58
+index:353,init_state:[-0.03418711 -0.09650855 -0.09812593  0.00972698],ep_reward:-70.0,intrinsic_reward:631.10,entropy:0.06
+index:354,init_state:[-0.01248277  0.05134214 -0.04868666  0.0062378 ],ep_reward:-140.0,intrinsic_reward:665.25,entropy:25.44
+index:355,init_state:[-0.06624091  0.01279362 -0.09187099 -0.00856869],ep_reward:-70.0,intrinsic_reward:661.06,entropy:0.05
+index:356,init_state:[-0.09238083  0.01561333  0.07522977  0.08673348],ep_reward:-76.0,intrinsic_reward:717.95,entropy:0.18
+index:357,init_state:[ 0.02607245 -0.05153507 -0.08883906 -0.08322897],ep_reward:-71.0,intrinsic_reward:601.67,entropy:0.03
+index:358,init_state:[ 0.08212918  0.03818924 -0.01615531  0.07805022],ep_reward:-95.0,intrinsic_reward:657.71,entropy:8.32
+index:359,init_state:[0.05015387 0.04836362 0.02215338 0.06922851],ep_reward:-76.0,intrinsic_reward:670.51,entropy:0.52
+index:360,init_state:[ 0.0170702  -0.0694409  -0.08086634  0.08457424],ep_reward:-77.0,intrinsic_reward:647.47,entropy:0.04
+index:361,init_state:[0.09761531 0.07460457 0.05405293 0.04530446],ep_reward:-103.0,intrinsic_reward:655.34,entropy:0.93
+index:362,init_state:[-0.00715518  0.07045208  0.09763236  0.0508798 ],ep_reward:-83.0,intrinsic_reward:694.82,entropy:0.04
+index:363,init_state:[0.01158996 0.05780935 0.08817423 0.09380475],ep_reward:-76.0,intrinsic_reward:699.98,entropy:0.08
+index:364,init_state:[-0.08982256  0.00857006 -0.01459709  0.07804176],ep_reward:-83.0,intrinsic_reward:702.33,entropy:0.05
+index:365,init_state:[-0.08997573  0.07680759  0.02588738 -0.08790156],ep_reward:-80.0,intrinsic_reward:664.40,entropy:0.59
+index:366,init_state:[0.03575871 0.02983233 0.07873459 0.00059897],ep_reward:-69.0,intrinsic_reward:651.71,entropy:0.04
+index:367,init_state:[-0.00469267 -0.05530008  0.02019477  0.09431015],ep_reward:-75.0,intrinsic_reward:667.13,entropy:0.10
+index:368,init_state:[ 0.0012223  -0.09953361 -0.02490955  0.02796007],ep_reward:-77.0,intrinsic_reward:628.04,entropy:0.01
+index:369,init_state:[ 0.02166409  0.05711858 -0.09823309 -0.04937236],ep_reward:-64.0,intrinsic_reward:636.02,entropy:0.11
+index:370,init_state:[ 0.07341073  0.03429092 -0.08233147 -0.02634821],ep_reward:-71.0,intrinsic_reward:623.24,entropy:0.02
+index:371,init_state:[ 0.01861849 -0.07034445 -0.01189388 -0.09885033],ep_reward:-80.0,intrinsic_reward:596.27,entropy:7.14
+index:372,init_state:[-0.01044372  0.05901531  0.07244244 -0.02534018],ep_reward:-84.0,intrinsic_reward:663.47,entropy:0.05
+index:373,init_state:[ 0.06710774  0.00026197 -0.08134885  0.09149721],ep_reward:-76.0,intrinsic_reward:652.21,entropy:0.30
+index:374,init_state:[-0.05203636  0.0769197   0.03865805  0.02644092],ep_reward:-85.0,intrinsic_reward:694.60,entropy:2.46
+index:375,init_state:[-0.04000584 -0.05501167 -0.08115737  0.0700737 ],ep_reward:-80.0,intrinsic_reward:661.87,entropy:0.28
+index:376,init_state:[-0.09731201 -0.07206397  0.08084244  0.00355448],ep_reward:-123.0,intrinsic_reward:663.31,entropy:8.88
+index:377,init_state:[-0.08229431  0.06817251 -0.06052639 -0.07153229],ep_reward:-76.0,intrinsic_reward:653.81,entropy:0.03
+index:378,init_state:[-0.03113819 -0.02325435 -0.09113643  0.06908101],ep_reward:-70.0,intrinsic_reward:667.25,entropy:0.01
+index:379,init_state:[-0.09022811  0.08290695  0.02791302 -0.03046343],ep_reward:-107.0,intrinsic_reward:686.29,entropy:6.56
+index:380,init_state:[-0.0957196   0.05413453  0.05203865  0.01236189],ep_reward:-78.0,intrinsic_reward:697.48,entropy:0.12
+index:381,init_state:[ 0.04095559 -0.0167153  -0.07281084 -0.04924899],ep_reward:-81.0,intrinsic_reward:613.47,entropy:0.05
+index:382,init_state:[-0.00352813 -0.08958642  0.00586211  0.00744669],ep_reward:-72.0,intrinsic_reward:626.68,entropy:0.03
+index:383,init_state:[-0.08271655  0.06162589 -0.08899968 -0.02262346],ep_reward:-83.0,intrinsic_reward:666.83,entropy:0.14
+index:384,init_state:[-0.09316005 -0.08919613  0.08140877  0.02427556],ep_reward:-98.0,intrinsic_reward:663.38,entropy:17.52
+index:385,init_state:[-0.09505089  0.07729601  0.0683748  -0.06889801],ep_reward:-77.0,intrinsic_reward:676.89,entropy:15.98
+index:386,init_state:[ 0.09523386  0.05883096 -0.09986519 -0.0091984 ],ep_reward:-70.0,intrinsic_reward:625.18,entropy:0.01
+index:387,init_state:[-0.07451186  0.07335758 -0.08197957 -0.08464728],ep_reward:-63.0,intrinsic_reward:645.18,entropy:0.10
+index:388,init_state:[ 0.09947586  0.003123    0.01605225 -0.03139307],ep_reward:-99.0,intrinsic_reward:609.26,entropy:0.11
+index:389,init_state:[0.03522238 0.0015223  0.06419331 0.0767394 ],ep_reward:-70.0,intrinsic_reward:666.56,entropy:0.06
+index:390,init_state:[ 0.01472444 -0.00110079 -0.08625853 -0.02327885],ep_reward:-71.0,intrinsic_reward:630.84,entropy:0.04
+index:391,init_state:[-0.01566719 -0.01032279 -0.03871596 -0.0551285 ],ep_reward:-63.0,intrinsic_reward:629.52,entropy:1.37
+index:392,init_state:[-0.00434486 -0.02763473 -0.05792494 -0.06878313],ep_reward:-62.0,intrinsic_reward:617.50,entropy:0.05
+index:393,init_state:[0.02311391 0.09757101 0.05308033 0.06968964],ep_reward:-76.0,intrinsic_reward:690.73,entropy:2.21
+index:394,init_state:[-0.05495576 -0.03596586  0.06536034  0.02640332],ep_reward:-82.0,intrinsic_reward:666.36,entropy:0.08
+index:395,init_state:[-0.08643135  0.02791768 -0.09102932 -0.07882279],ep_reward:-85.0,intrinsic_reward:638.26,entropy:0.08
+index:396,init_state:[-0.07574315  0.09572242  0.0658791   0.08991666],ep_reward:-77.0,intrinsic_reward:730.68,entropy:0.03
+index:397,init_state:[ 0.09650736  0.0256938  -0.08745427  0.04642041],ep_reward:-71.0,intrinsic_reward:632.89,entropy:0.18
+index:398,init_state:[-0.00011948 -0.05047838  0.02121108 -0.04378532],ep_reward:-87.0,intrinsic_reward:621.11,entropy:0.43
+index:399,init_state:[ 0.00524725  0.04445286 -0.02532448  0.04095279],ep_reward:-79.0,intrinsic_reward:666.86,entropy:3.01
+index:400,init_state:[ 0.01354926  0.03321238 -0.08259762  0.00989074],ep_reward:-87.0,intrinsic_reward:648.74,entropy:1.46
+index:401,init_state:[-0.06156359 -0.02849262 -0.07243108 -0.02505077],ep_reward:-70.0,intrinsic_reward:643.09,entropy:0.02
+index:402,init_state:[ 0.04255262 -0.03285882  0.09952618  0.06458539],ep_reward:-70.0,intrinsic_reward:653.00,entropy:0.31
+index:403,init_state:[ 0.08488762  0.04016898  0.05221999 -0.06181148],ep_reward:-117.0,intrinsic_reward:614.45,entropy:8.19
+index:404,init_state:[ 0.04539884  0.06802768  0.08497211 -0.01027149],ep_reward:-100.0,intrinsic_reward:651.37,entropy:11.13
+index:405,init_state:[-0.09678464  0.03920135 -0.06804029 -0.08614976],ep_reward:-68.0,intrinsic_reward:641.69,entropy:0.15
+index:406,init_state:[-0.09175446 -0.06067468  0.06517995  0.08136145],ep_reward:-68.0,intrinsic_reward:687.61,entropy:0.08
+index:407,init_state:[0.04037313 0.00708214 0.06272864 0.09428669],ep_reward:-92.0,intrinsic_reward:670.64,entropy:0.57
+index:408,init_state:[-0.04684737  0.09182117 -0.04461802  0.06012876],ep_reward:-69.0,intrinsic_reward:698.50,entropy:0.01
+index:409,init_state:[ 0.05153914 -0.03774872  0.0482975   0.07549451],ep_reward:-71.0,intrinsic_reward:646.91,entropy:0.00
+index:410,init_state:[-0.09482244 -0.04264985  0.06276104 -0.07227682],ep_reward:-69.0,intrinsic_reward:642.14,entropy:0.11
+index:411,init_state:[-0.08853169  0.03342031 -0.07430068  0.08986158],ep_reward:-83.0,intrinsic_reward:704.10,entropy:0.11
+index:412,init_state:[-0.02695656 -0.03902036 -0.09624539  0.01251633],ep_reward:-71.0,intrinsic_reward:640.74,entropy:0.03
+index:413,init_state:[ 0.07686011  0.09878518 -0.00919588 -0.04443771],ep_reward:-84.0,intrinsic_reward:629.98,entropy:11.94
+index:414,init_state:[0.04603772 0.02831592 0.06388783 0.01136712],ep_reward:-69.0,intrinsic_reward:645.96,entropy:0.04
+index:415,init_state:[-0.08248685 -0.09089343  0.08297656  0.03549574],ep_reward:-94.0,intrinsic_reward:660.98,entropy:14.93
+index:416,init_state:[-0.09041411 -0.02137094 -0.09359926  0.08141243],ep_reward:-83.0,intrinsic_reward:684.83,entropy:1.60
+index:417,init_state:[-0.07087793 -0.06203771 -0.04168006  0.07990016],ep_reward:-70.0,intrinsic_reward:670.16,entropy:0.05
+index:418,init_state:[0.0074316  0.09445196 0.07111557 0.07392056],ep_reward:-76.0,intrinsic_reward:696.05,entropy:2.05
+index:419,init_state:[ 0.05040744  0.02449326 -0.04933004  0.02146101],ep_reward:-62.0,intrinsic_reward:638.80,entropy:1.67
+index:420,init_state:[ 0.0316493   0.09445593 -0.05698907  0.0453118 ],ep_reward:-69.0,intrinsic_reward:668.08,entropy:0.01
+index:421,init_state:[-0.08214241  0.07137047 -0.04787451  0.02780547],ep_reward:-78.0,intrinsic_reward:690.86,entropy:0.11
+index:422,init_state:[ 0.00408154  0.04057839 -0.09153264  0.07300159],ep_reward:-104.0,intrinsic_reward:671.03,entropy:21.17
+index:423,init_state:[ 0.06203024  0.0155551  -0.05284808  0.04772893],ep_reward:-71.0,intrinsic_reward:640.54,entropy:0.15
+index:424,init_state:[ 0.05091316 -0.06516501 -0.02721472  0.05834237],ep_reward:-83.0,intrinsic_reward:627.28,entropy:0.02
+index:425,init_state:[ 0.00310737  0.0544544  -0.09926049 -0.01241243],ep_reward:-64.0,intrinsic_reward:646.88,entropy:0.09
+index:426,init_state:[-0.00494275 -0.02574353 -0.09506267 -0.07376873],ep_reward:-71.0,intrinsic_reward:611.49,entropy:0.10
+index:427,init_state:[-0.03259092  0.02481989  0.05921927  0.06345808],ep_reward:-83.0,intrinsic_reward:685.33,entropy:0.01
+index:428,init_state:[-0.00729162  0.06242395 -0.07319158 -0.09910332],ep_reward:-72.0,intrinsic_reward:622.77,entropy:0.02
+index:429,init_state:[0.05140259 0.04115611 0.04851376 0.0638125 ],ep_reward:-79.0,intrinsic_reward:662.03,entropy:7.70
+index:430,init_state:[-0.00361654  0.06729462 -0.09221601  0.03899383],ep_reward:-61.0,intrinsic_reward:667.82,entropy:0.01
+index:431,init_state:[ 0.08826226  0.07302231  0.05854787 -0.04762914],ep_reward:-133.0,intrinsic_reward:622.61,entropy:2.13
+index:432,init_state:[-0.00380965 -0.02403919  0.09234343 -0.04427361],ep_reward:-103.0,intrinsic_reward:631.16,entropy:5.88
+index:433,init_state:[ 0.05952695 -0.0727903  -0.01474258 -0.07248539],ep_reward:-79.0,intrinsic_reward:585.72,entropy:0.47
+index:434,init_state:[-0.05724919 -0.04291755 -0.06857422  0.04529963],ep_reward:-70.0,intrinsic_reward:657.27,entropy:0.05
+index:435,init_state:[ 0.01444929 -0.06865618 -0.05079189  0.06064689],ep_reward:-77.0,intrinsic_reward:635.43,entropy:0.07
+index:436,init_state:[ 0.09663987 -0.01661955 -0.01838898 -0.01044198],ep_reward:-82.0,intrinsic_reward:605.12,entropy:0.06
+index:437,init_state:[-0.03384213 -0.02077049 -0.09877229 -0.0402277 ],ep_reward:-70.0,intrinsic_reward:627.81,entropy:0.02
+index:438,init_state:[ 0.02117812 -0.0852941  -0.01515161 -0.0869263 ],ep_reward:-62.0,intrinsic_reward:588.79,entropy:3.49
+index:439,init_state:[-0.04974839  0.0819295  -0.0281821  -0.02783859],ep_reward:-92.0,intrinsic_reward:665.30,entropy:2.91
+index:440,init_state:[0.04254989 0.07117371 0.02578507 0.06074855],ep_reward:-76.0,intrinsic_reward:668.02,entropy:0.14
+index:441,init_state:[-0.09776941 -0.03583495  0.01661835  0.09329488],ep_reward:-69.0,intrinsic_reward:692.58,entropy:0.01
+index:442,init_state:[ 0.09931775  0.09976456  0.08427346 -0.0029759 ],ep_reward:-81.0,intrinsic_reward:639.48,entropy:9.00
+index:443,init_state:[-0.04567675 -0.0710893  -0.09097354  0.01010119],ep_reward:-70.0,intrinsic_reward:633.41,entropy:0.02
+index:444,init_state:[ 0.04093848  0.00843805 -0.04048169  0.09771598],ep_reward:-62.0,intrinsic_reward:660.05,entropy:0.01
+index:445,init_state:[-0.04850989  0.04241776  0.00192274 -0.04285771],ep_reward:-85.0,intrinsic_reward:652.40,entropy:0.05
+index:446,init_state:[-0.08767641  0.09431401  0.05310887 -0.04435521],ep_reward:-83.0,intrinsic_reward:679.44,entropy:0.30
+index:447,init_state:[ 0.07632259 -0.07711242 -0.0913425   0.09660663],ep_reward:-68.0,intrinsic_reward:623.06,entropy:0.02
+index:448,init_state:[-0.00152549  0.03949519 -0.05395132  0.07333915],ep_reward:-88.0,intrinsic_reward:671.96,entropy:0.63
+index:449,init_state:[-0.0183403  -0.0195978   0.03466515 -0.06432566],ep_reward:-139.0,intrinsic_reward:624.12,entropy:8.24
+index:450,init_state:[ 0.06086511  0.02632648  0.01915095 -0.032397  ],ep_reward:-70.0,intrinsic_reward:620.64,entropy:0.02
+index:451,init_state:[ 0.07111057 -0.04283056  0.09431826 -0.00945153],ep_reward:-70.0,intrinsic_reward:612.82,entropy:0.35
+index:452,init_state:[ 0.06197477 -0.05190641 -0.03642838 -0.01146517],ep_reward:-82.0,intrinsic_reward:603.97,entropy:0.37
+index:453,init_state:[0.03404593 0.05272147 0.0547654  0.06930154],ep_reward:-84.0,intrinsic_reward:670.46,entropy:1.18
+index:454,init_state:[-0.09433248  0.01225467 -0.04280399  0.0108356 ],ep_reward:-158.0,intrinsic_reward:670.63,entropy:1.10
+index:455,init_state:[ 0.07113263  0.01652711 -0.07650968 -0.09278633],ep_reward:-81.0,intrinsic_reward:594.45,entropy:0.02
+index:456,init_state:[-0.06760027 -0.05382306 -0.09822861 -0.05274051],ep_reward:-85.0,intrinsic_reward:619.96,entropy:0.13
+index:457,init_state:[ 0.01409367  0.03272779 -0.00021998  0.01467271],ep_reward:-62.0,intrinsic_reward:648.76,entropy:0.04
+index:458,init_state:[-0.00724283 -0.07627409 -0.0947955  -0.07159499],ep_reward:-70.0,intrinsic_reward:597.90,entropy:0.01
+index:459,init_state:[-0.09872624 -0.06552342  0.01529901 -0.04634229],ep_reward:-85.0,intrinsic_reward:636.34,entropy:0.02
+index:460,init_state:[-0.07912447 -0.09431977 -0.02182173 -0.02291649],ep_reward:-70.0,intrinsic_reward:627.75,entropy:0.01
+index:461,init_state:[-0.0734998   0.05315061 -0.02864691  0.05749452],ep_reward:-77.0,intrinsic_reward:691.58,entropy:1.75
+index:462,init_state:[-0.07426828 -0.02091637 -0.05015106  0.05703966],ep_reward:-69.0,intrinsic_reward:670.41,entropy:4.94
+index:463,init_state:[ 0.07409137  0.08688725 -0.05536491  0.07202384],ep_reward:-75.0,intrinsic_reward:657.69,entropy:1.52
+index:464,init_state:[ 0.06677924 -0.04570282  0.05365416  0.04308969],ep_reward:-71.0,intrinsic_reward:624.78,entropy:0.01
+index:465,init_state:[ 0.02537462  0.03358868  0.01484476 -0.00457141],ep_reward:-62.0,intrinsic_reward:639.77,entropy:0.04
+index:466,init_state:[ 0.0517415   0.04531913 -0.00332366 -0.07086261],ep_reward:-81.0,intrinsic_reward:613.69,entropy:0.09
+index:467,init_state:[ 0.06595955  0.06471173 -0.07095762  0.08080958],ep_reward:-69.0,intrinsic_reward:656.75,entropy:0.12
+index:468,init_state:[-0.08557574  0.07265268 -0.0361001   0.07465561],ep_reward:-78.0,intrinsic_reward:704.75,entropy:0.28
+index:469,init_state:[ 0.02172193  0.06021762 -0.07179622 -0.03328189],ep_reward:-74.0,intrinsic_reward:633.30,entropy:0.43
+index:470,init_state:[ 0.05836024 -0.08846617  0.06240143  0.05018217],ep_reward:-71.0,intrinsic_reward:617.98,entropy:0.42
+index:471,init_state:[ 0.03406428  0.03456755  0.07586267 -0.01619315],ep_reward:-70.0,intrinsic_reward:637.91,entropy:5.52
+index:472,init_state:[ 0.04661566  0.08134838  0.03546322 -0.0673601 ],ep_reward:-89.0,intrinsic_reward:625.87,entropy:0.18
+index:473,init_state:[-0.02142346  0.0414844   0.02560917 -0.03040777],ep_reward:-81.0,intrinsic_reward:647.35,entropy:0.60
+index:474,init_state:[-0.08333445  0.05232326 -0.09852412  0.02393011],ep_reward:-82.0,intrinsic_reward:673.05,entropy:0.12
+index:475,init_state:[ 0.01713018 -0.09494434  0.02329398  0.09788845],ep_reward:-78.0,intrinsic_reward:640.04,entropy:0.31
+index:476,init_state:[-0.06076117 -0.03921945  0.00555775 -0.00716945],ep_reward:-71.0,intrinsic_reward:643.33,entropy:0.01
+index:477,init_state:[ 0.0182144  -0.0846287   0.01470709 -0.09118846],ep_reward:-73.0,intrinsic_reward:586.57,entropy:0.33
+index:478,init_state:[-0.05682502 -0.0102668  -0.09637964 -0.04747809],ep_reward:-70.0,intrinsic_reward:627.76,entropy:0.10
+index:479,init_state:[-0.032959    0.01388198 -0.01446482 -0.0181392 ],ep_reward:-88.0,intrinsic_reward:644.36,entropy:1.31
+index:480,init_state:[ 0.03320426 -0.067683    0.04528186  0.07006382],ep_reward:-63.0,intrinsic_reward:635.37,entropy:0.05
+index:481,init_state:[-0.05148345  0.02752912 -0.02846785 -0.04578387],ep_reward:-63.0,intrinsic_reward:643.30,entropy:0.13
+index:482,init_state:[0.03736484 0.05973544 0.06246893 0.05657043],ep_reward:-75.0,intrinsic_reward:664.56,entropy:0.56
+index:483,init_state:[-0.05453038 -0.03813249  0.08675436  0.06862955],ep_reward:-81.0,intrinsic_reward:673.66,entropy:1.15
+index:484,init_state:[ 0.0488411   0.04409243 -0.01956929 -0.0383759 ],ep_reward:-71.0,intrinsic_reward:621.08,entropy:0.13
+index:485,init_state:[-0.01992123  0.08931816  0.05720717  0.04120877],ep_reward:-84.0,intrinsic_reward:683.78,entropy:0.14
+index:486,init_state:[0.07655963 0.04412157 0.02718059 0.08634594],ep_reward:-102.0,intrinsic_reward:654.66,entropy:13.86
+index:487,init_state:[-0.01933783  0.00046339 -0.01178735  0.0746237 ],ep_reward:-75.0,intrinsic_reward:666.46,entropy:0.05
+index:488,init_state:[0.07634389 0.01771816 0.02492044 0.07266647],ep_reward:-95.0,intrinsic_reward:643.15,entropy:11.50
+index:489,init_state:[-0.08286411 -0.08999185  0.02725796  0.09159091],ep_reward:-63.0,intrinsic_reward:667.35,entropy:0.01
+index:490,init_state:[-0.04860763  0.07345198  0.04109972 -0.06703526],ep_reward:-79.0,intrinsic_reward:650.68,entropy:0.02
+index:491,init_state:[ 0.06325049 -0.03323403  0.04324444  0.05534494],ep_reward:-70.0,intrinsic_reward:629.57,entropy:1.42
+index:492,init_state:[ 0.0041061  -0.05071455 -0.03381881  0.05459295],ep_reward:-78.0,intrinsic_reward:636.90,entropy:0.03
+index:493,init_state:[-0.00371799 -0.02425736  0.04926242 -0.04708613],ep_reward:-75.0,intrinsic_reward:620.76,entropy:0.13
+index:494,init_state:[-0.0670097  -0.08411646  0.0093258  -0.02153658],ep_reward:-70.0,intrinsic_reward:626.69,entropy:0.02
+index:495,init_state:[ 0.03316604  0.00514593  0.00649437 -0.05367484],ep_reward:-71.0,intrinsic_reward:612.51,entropy:5.77
+index:496,init_state:[ 0.01400014 -0.01074592 -0.093507   -0.0407107 ],ep_reward:-72.0,intrinsic_reward:613.45,entropy:0.01
+index:497,init_state:[ 0.04441816  0.06075883  0.0071606  -0.02143849],ep_reward:-70.0,intrinsic_reward:631.40,entropy:0.07
+index:498,init_state:[ 0.04517679 -0.04414652 -0.07876649 -0.02016853],ep_reward:-81.0,intrinsic_reward:602.36,entropy:0.01
+index:499,init_state:[ 0.06882488 -0.08191607  0.00658906  0.02713231],ep_reward:-79.0,intrinsic_reward:602.86,entropy:0.26
+index:500,init_state:[ 0.05796801  0.02338192  0.0742413  -0.06145753],ep_reward:-69.0,intrinsic_reward:611.29,entropy:0.11
+index:501,init_state:[0.05242207 0.00447554 0.09639092 0.01771424],ep_reward:-76.0,intrinsic_reward:634.48,entropy:0.13
+index:502,init_state:[-0.03743282  0.07477776  0.05152696 -0.03375405],ep_reward:-87.0,intrinsic_reward:657.94,entropy:1.17
+index:503,init_state:[ 0.0501947   0.08309519 -0.08678392 -0.04684684],ep_reward:-70.0,intrinsic_reward:622.15,entropy:0.01
+index:504,init_state:[-0.02182781  0.07538606  0.02859813 -0.04902382],ep_reward:-79.0,intrinsic_reward:646.58,entropy:0.02
+index:505,init_state:[-0.04912755 -0.06481836  0.06527998  0.07883769],ep_reward:-87.0,intrinsic_reward:663.04,entropy:0.60
+index:506,init_state:[ 0.03605913  0.06894239 -0.05296532 -0.08422296],ep_reward:-83.0,intrinsic_reward:613.56,entropy:2.56
+index:507,init_state:[-0.0638058  -0.09828851 -0.01076325 -0.09287144],ep_reward:-70.0,intrinsic_reward:599.33,entropy:0.04
+index:508,init_state:[-0.05656592  0.06536663 -0.06605881  0.06435651],ep_reward:-86.0,intrinsic_reward:684.42,entropy:1.13
+index:509,init_state:[-0.0053633  -0.01286783  0.05635907 -0.00940883],ep_reward:-96.0,intrinsic_reward:634.56,entropy:1.19
+index:510,init_state:[-0.00522752 -0.08149344  0.09909937 -0.06967582],ep_reward:-61.0,intrinsic_reward:602.27,entropy:0.03
+index:511,init_state:[ 0.08418989 -0.06526635  0.0975863  -0.06316912],ep_reward:-71.0,intrinsic_reward:582.50,entropy:0.03
+index:512,init_state:[0.06043705 0.01597028 0.07526954 0.01038677],ep_reward:-79.0,intrinsic_reward:629.47,entropy:0.48
+index:513,init_state:[ 0.04128271 -0.01836197 -0.06527772 -0.04818263],ep_reward:-81.0,intrinsic_reward:601.18,entropy:0.08
+index:514,init_state:[-0.06615079 -0.03014679  0.06803807 -0.06304707],ep_reward:-85.0,intrinsic_reward:631.03,entropy:0.01
+index:515,init_state:[ 0.00105293 -0.06041219 -0.09098211 -0.00079563],ep_reward:-77.0,intrinsic_reward:613.61,entropy:0.04
+index:516,init_state:[-0.0505145   0.04140355  0.020652   -0.09503612],ep_reward:-85.0,intrinsic_reward:631.03,entropy:0.00
+index:517,init_state:[-0.08336772  0.03333907 -0.03022923  0.00193445],ep_reward:-76.0,intrinsic_reward:664.31,entropy:0.03
+index:518,init_state:[-0.03000204  0.01656727  0.06497651  0.03168955],ep_reward:-83.0,intrinsic_reward:662.60,entropy:0.02
+index:519,init_state:[ 0.05746114  0.07580762 -0.02477031 -0.08241698],ep_reward:-98.0,intrinsic_reward:609.07,entropy:1.59
+index:520,init_state:[ 0.01263954 -0.06903643 -0.04796276  0.08135843],ep_reward:-77.0,intrinsic_reward:634.03,entropy:0.02
+index:521,init_state:[ 0.06588802 -0.00929591 -0.09103758  0.00117899],ep_reward:-82.0,intrinsic_reward:608.38,entropy:0.03
+index:522,init_state:[ 0.08796769  0.0336158   0.00912615 -0.02300994],ep_reward:-88.0,intrinsic_reward:609.28,entropy:0.51
+index:523,init_state:[ 0.05551343  0.07881199 -0.00524666  0.03770716],ep_reward:-76.0,intrinsic_reward:647.24,entropy:0.45
+index:524,init_state:[ 0.01540707 -0.06489982 -0.0051333  -0.04493047],ep_reward:-88.0,intrinsic_reward:599.07,entropy:0.68
+index:525,init_state:[ 0.04820219 -0.03288414 -0.04580646  0.01658326],ep_reward:-83.0,intrinsic_reward:613.31,entropy:0.04
+index:526,init_state:[-0.05272178  0.00794229  0.03810973  0.01679926],ep_reward:-77.0,intrinsic_reward:658.66,entropy:0.01
+index:527,init_state:[-0.00207057 -0.04344134  0.06452946  0.06784524],ep_reward:-72.0,intrinsic_reward:649.09,entropy:0.01
+index:528,init_state:[ 0.01293115  0.03575771  0.08450931 -0.03843656],ep_reward:-79.0,intrinsic_reward:632.60,entropy:0.17
+index:529,init_state:[-0.03825852  0.04504436  0.03764036 -0.09449052],ep_reward:-82.0,intrinsic_reward:628.51,entropy:0.53
+index:530,init_state:[ 9.1131791e-02 -9.7411416e-02  9.1116162e-05  1.6954757e-02],ep_reward:-83.0,intrinsic_reward:585.92,entropy:0.03
+index:531,init_state:[ 0.01199554 -0.00326126  0.04204658 -0.08230136],ep_reward:-70.0,intrinsic_reward:606.96,entropy:0.17
+index:532,init_state:[-0.09558892 -0.00544122  0.08294185 -0.07986856],ep_reward:-76.0,intrinsic_reward:639.60,entropy:0.30
+index:533,init_state:[0.04282768 0.00471914 0.08800083 0.07830064],ep_reward:-101.0,intrinsic_reward:653.39,entropy:1.01
+index:534,init_state:[-0.09954978  0.00153017  0.07575517 -0.04267936],ep_reward:-76.0,intrinsic_reward:653.17,entropy:0.04
+index:535,init_state:[ 0.09478485 -0.04428583 -0.09544646 -0.02468948],ep_reward:-84.0,intrinsic_reward:583.16,entropy:0.41
+index:536,init_state:[ 0.09123381 -0.01943058  0.03015945  0.07894857],ep_reward:-101.0,intrinsic_reward:626.24,entropy:2.25
+index:537,init_state:[-0.06499089 -0.00716824  0.08084198 -0.04397473],ep_reward:-77.0,intrinsic_reward:641.35,entropy:0.02
+index:538,init_state:[-0.07099726  0.05073973  0.04802819  0.09556947],ep_reward:-77.0,intrinsic_reward:702.40,entropy:0.09
+index:539,init_state:[-0.06418297  0.03938193  0.02578609  0.0857311 ],ep_reward:-77.0,intrinsic_reward:691.44,entropy:0.05
+index:540,init_state:[-0.07699756  0.07411017 -0.01697609  0.05804488],ep_reward:-85.0,intrinsic_reward:689.95,entropy:1.01
+index:541,init_state:[0.09397566 0.07946829 0.09290251 0.00667063],ep_reward:-101.0,intrinsic_reward:630.66,entropy:15.69
+index:542,init_state:[-0.01665853  0.07853698 -0.09134505 -0.0380119 ],ep_reward:-64.0,intrinsic_reward:635.03,entropy:0.05
+index:543,init_state:[-0.06093492  0.08900908 -0.07557726  0.03997068],ep_reward:-84.0,intrinsic_reward:677.68,entropy:0.97
+index:544,init_state:[ 0.05764786 -0.08327765  0.0746246   0.07754796],ep_reward:-87.0,intrinsic_reward:621.79,entropy:3.29
+index:545,init_state:[ 0.05000709  0.02334318 -0.03347849  0.0372758 ],ep_reward:-63.0,intrinsic_reward:631.63,entropy:0.02
+index:546,init_state:[0.03689672 0.09881757 0.09252054 0.09727595],ep_reward:-91.0,intrinsic_reward:684.24,entropy:2.04
+index:547,init_state:[ 0.00827845 -0.02703147 -0.05722746  0.00739414],ep_reward:-72.0,intrinsic_reward:620.73,entropy:0.20
+index:548,init_state:[ 0.06862957 -0.08859866  0.07420716 -0.09950732],ep_reward:-81.0,intrinsic_reward:566.33,entropy:0.84
+index:549,init_state:[-0.00585069  0.09680237  0.0173177  -0.05990234],ep_reward:-86.0,intrinsic_reward:637.41,entropy:3.12
+index:550,init_state:[-0.06855099 -0.02198413  0.06819624 -0.08347593],ep_reward:-83.0,intrinsic_reward:623.91,entropy:0.02
+index:551,init_state:[ 0.05985827 -0.06241033 -0.08009511  0.03248175],ep_reward:-80.0,intrinsic_reward:602.82,entropy:0.59

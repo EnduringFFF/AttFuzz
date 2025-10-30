@@ -1,0 +1,13 @@
+###########################
+###### testing start ######
+###########################
+##################### with no noise agent_mean_reward:-84.8 ##################
+###################### noise_degree:3 #######################
+noise_degree:3, mode:True, mean_reward:-79.9
+noise_degree:3, mode:False, mean_reward:-200.0
+###################### noise_degree:2 #######################
+noise_degree:2, mode:True, mean_reward:-75.5
+noise_degree:2, mode:False, mean_reward:-200.0
+###################### noise_degree:1 #######################
+noise_degree:1, mode:True, mean_reward:-85.1
+noise_degree:1, mode:False, mean_reward:-145.1
